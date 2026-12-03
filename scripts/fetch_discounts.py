@@ -168,14 +168,18 @@ def cdn_pages(html, soup):
     и подставляем номера страниц: .../sk/data/1/<id>/<n>.jpg"""
     meta = soup.find("meta", attrs={"property": "og:image"})
     cover = meta.get("content") if meta else None
-    m = re.match(r"^(.*/)(\d+)\.(jpg|jpeg|webp|png)$", cover or "")
+    m = re.match(r"^(.*/)(\d+)\.(jpg|jpeg|webp|png)(\?.*)?$", cover or "")
     if not m:
         log("  og:image не найден или другой формат:", cover)
         return []
     base, ext = m.group(1), m.group(3)
     nums = [int(x) for x in re.findall(r"strana\s+(\d+)", html)]
     count = max(nums) if nums else 40
+    host = re.match(r"^(https?://[^/]+)/", base).group(1)
+    tail = re.search(r"(sk/data/.*)$", base)
     bases = [base, re.sub(r"/thumbor/.*?/(?=sk/data/)", "/", base)]
+    if tail:
+        bases.append(f"{host}/thumbor/unsafe/0x0/filters:quality(80)/{tail.group(1)}")
     for b in dict.fromkeys(bases):
         try:
             r = requests.get(f"{b}1.{ext}", headers=HEADERS, timeout=30)

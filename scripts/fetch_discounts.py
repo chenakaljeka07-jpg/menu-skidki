@@ -33,7 +33,7 @@ HUBS = {
     "Billa": "https://www.billa.sk/letaky-a-akcie/letaky",
 }
 SKIP_WORDS = ("hracky", "kralovstvo", "nabytok", "spotrebny", "magazin", "parkside", "textil", "katalog")
-MAX_IMAGES = 48
+MAX_IMAGES = 80
 BATCH = 16  # меньше запросов: у бесплатного тарифа маленький дневной лимит
 
 PROMPT = """Toto je časť letáku obchodu {store}. Vypíš VŠETKY akciové POTRAVINY a NÁPOJE (nie drogériu, oblečenie, náradie, elektroniku).
@@ -163,6 +163,31 @@ def pick_leaflets(store, hub_html):
     return out[:2]
 
 
+def cdn_pages(html, soup):
+    """Страницы листовки на letakomat подгружаются скриптом; берём адрес обложки (og:image)
+    и подставляем номера страниц: .../sk/data/1/<id>/<n>.jpg"""
+    meta = soup.find("meta", attrs={"property": "og:image"})
+    cover = meta.get("content") if meta else None
+    m = re.match(r"^(.*/)(\d+)\.(jpg|jpeg|webp|png)$", cover or "")
+    if not m:
+        log("  og:image не найден или другой формат:", cover)
+        return []
+    base, ext = m.group(1), m.group(3)
+    nums = [int(x) for x in re.findall(r"strana\s+(\d+)", html)]
+    count = max(nums) if nums else 40
+    bases = [base, re.sub(r"/thumbor/.*?/(?=sk/data/)", "/", base)]
+    for b in dict.fromkeys(bases):
+        try:
+            r = requests.get(f"{b}1.{ext}", headers=HEADERS, timeout=30)
+            log(f"  проверка {b}1.{ext}: {r.status_code} {r.headers.get('content-type')}")
+            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
+                log(f"  страниц в листовке: {count}, база: {b}")
+                return [f"{b}{n}.{ext}" for n in range(0, min(count, MAX_IMAGES))]
+        except requests.RequestException as e:
+            log("  ошибка проверки", b, e)
+    return []
+
+
 def leaflet_images(url):
     html = get(url).text
     soup = BeautifulSoup(html, "html.parser")
@@ -176,6 +201,9 @@ def leaflet_images(url):
         ss = img.get("srcset")
         if ss:
             urls.append(urljoin(url, ss.split(",")[-1].strip().split(" ")[0]))
+    cdn = cdn_pages(html, soup)
+    if cdn:
+        return html, cdn
     seen, res = set(), []
     for u in urls:
         if u in seen or re.search(r"logo|icon|avatar|sprite|banner|\.svg", u, re.I):

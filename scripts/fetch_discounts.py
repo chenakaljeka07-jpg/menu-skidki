@@ -20,7 +20,7 @@ import requests
 from bs4 import BeautifulSoup
 from PIL import Image
 
-MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"] if m]
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] if m]
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "discounts.json")
 HEADERS = {
@@ -71,8 +71,8 @@ def ask(client, store, parts):
     }
     last = None
     for model in MODELS:
-        for attempt in range(3):
-            r = requests.post(API.format(m=model), headers={"x-goog-api-key": key}, json=body, timeout=180)
+        for attempt in range(4):
+            r = requests.post(API.format(m=model), headers={"x-goog-api-key": key}, json=body, timeout=300)
             if r.status_code == 200:
                 try:
                     text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
@@ -83,8 +83,9 @@ def ask(client, store, parts):
                 return parse_json_array(text)
             last = f"{model}: {r.status_code} {r.text[:300]}"
             log(last)
-            if r.status_code == 429 and "limit: 0" not in r.text and attempt < 2:
-                time.sleep(65)
+            temporary = r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "limit: 0" not in r.text)
+            if temporary and attempt < 3:
+                time.sleep(30 * (attempt + 1))
                 continue
             break
     raise SystemExit("Gemini недоступен: " + str(last))
@@ -125,8 +126,8 @@ def billa(client):
     if len(text) < 2000:
         raise SystemExit("Billa: в PDF почти нет текста, нужен другой способ")
     items = []
-    for i in range(0, len(text), 50000):
-        items += ask(client, "Billa", [{"text": text[i:i + 50000]}])
+    for i in range(0, len(text), 100000):
+        items += ask(client, "Billa", [{"text": text[i:i + 100000]}])
     return valid, items
 
 

@@ -72,7 +72,15 @@ def ask(client, store, parts):
     last = None
     for model in MODELS:
         for attempt in range(4):
-            r = requests.post(API.format(m=model), headers={"x-goog-api-key": key}, json=body, timeout=300)
+            try:
+                r = requests.post(API.format(m=model), headers={"x-goog-api-key": key}, json=body, timeout=150)
+            except requests.exceptions.RequestException as e:
+                last = f"{model}: {type(e).__name__}"
+                log(last)
+                if attempt < 2:
+                    time.sleep(20)
+                    continue
+                break
             if r.status_code == 200:
                 try:
                     text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
@@ -122,12 +130,14 @@ def billa(client):
         f.write(pdf)
         f.flush()
         text = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, check=True).stdout
-    log(f"Billa: PDF {len(pdf)//1024} КБ, текста {len(text)} символов")
+    text = re.sub(r"[ \t]+", " ", text)
+    text = re.sub(r"\n\s*\n+", "\n", text)
+    log(f"Billa: PDF {len(pdf)//1024} КБ, текста после очистки {len(text)} символов")
     if len(text) < 2000:
         raise SystemExit("Billa: в PDF почти нет текста, нужен другой способ")
     items = []
-    for i in range(0, len(text), 100000):
-        items += ask(client, "Billa", [{"text": text[i:i + 100000]}])
+    for i in range(0, len(text), 30000):
+        items += ask(client, "Billa", [{"text": text[i:i + 30000]}])
     return valid, items
 
 

@@ -1,0 +1,58 @@
+name: Обновить скидки
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # понедельник: Lidl
+    - cron: "0 5 * * 3"   # среда: Billa
+    - cron: "0 5 * * 4"   # четверг: Kaufland
+  workflow_dispatch:
+    inputs:
+      store:
+        description: "Магазин"
+        required: true
+        default: "Lidl"
+        type: choice
+        options: [Lidl, Billa, Kaufland]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discounts
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Установка зависимостей
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y poppler-utils
+          pip install anthropic requests beautifulsoup4 pillow
+      - name: Выбор магазина
+        id: s
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "store=${{ inputs.store }}" >> "$GITHUB_OUTPUT"
+          else
+            case "$(date -u +%u)" in
+              1) echo "store=Lidl" >> "$GITHUB_OUTPUT";;
+              3) echo "store=Billa" >> "$GITHUB_OUTPUT";;
+              4) echo "store=Kaufland" >> "$GITHUB_OUTPUT";;
+            esac
+          fi
+      - name: Собрать акции
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/fetch_discounts.py "${{ steps.s.outputs.store }}"
+      - name: Сохранить
+        run: |
+          git config user.name "discounts-bot"
+          git config user.email "discounts-bot@users.noreply.github.com"
+          git add data/discounts.json
+          git diff --cached --quiet || git commit -m "Скидки: ${{ steps.s.outputs.store }}"
+          git pull --rebase origin "${GITHUB_REF_NAME}" && git push

@@ -23,6 +23,8 @@ from PIL import Image
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] if m]
 API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "discounts.json")
+START = time.time()
+DEADLINE = 18 * 60  # секунд на весь запуск
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
     "Accept-Language": "sk-SK,sk;q=0.9",
@@ -34,7 +36,7 @@ HUBS = {
 }
 SKIP_WORDS = ("hracky", "kralovstvo", "nabytok", "spotrebny", "magazin", "parkside", "textil", "katalog")
 MAX_IMAGES = 80
-BATCH = 16  # меньше запросов: у бесплатного тарифа маленький дневной лимит
+BATCH = 30  # меньше запросов: у бесплатного тарифа маленький дневной лимит
 
 PROMPT = """Toto je časť letáku obchodu {store}. Vypíš VŠETKY akciové POTRAVINY a NÁPOJE (nie drogériu, oblečenie, náradie, elektroniku).
 Vráť IBA JSON pole objektov bez ďalšieho textu:
@@ -64,6 +66,8 @@ def parse_json_array(text):
 
 
 def ask(client, store, parts):
+    if time.time() - START > DEADLINE:
+        raise SystemExit("Слишком долго, останавливаюсь, старые данные не трогаю")
     key = os.environ["GEMINI_API_KEY"]
     body = {
         "contents": [{"parts": parts + [{"text": PROMPT.format(store=store)}]}],
@@ -91,9 +95,14 @@ def ask(client, store, parts):
                 return parse_json_array(text)
             last = f"{model}: {r.status_code} {r.text[:300]}"
             log(last)
-            temporary = r.status_code in (500, 502, 503, 504) or (r.status_code == 429 and "limit: 0" not in r.text)
-            if temporary and attempt < 3:
-                time.sleep(30 * (attempt + 1))
+            body_text = r.text
+            per_minute = r.status_code == 429 and "PerMinute" in body_text and "PerDay" not in body_text
+            overloaded = r.status_code in (500, 502, 503, 504)
+            if r.status_code == 429 and not per_minute:
+                log(f"{model}: дневной лимит исчерпан, пробую другую модель")
+                break
+            if (per_minute or overloaded) and attempt < 2 and time.time() - START < DEADLINE:
+                time.sleep(65 if per_minute else 30 * (attempt + 1))
                 continue
             break
     raise SystemExit("Gemini недоступен: " + str(last))
@@ -160,7 +169,9 @@ def pick_leaflets(store, hub_html):
     for d, u in sorted(set(cands), reverse=True):
         if (newest - d).days <= 4 and u not in out:
             out.append(u)
-    return out[:2]
+    generic = [u for u in out if f"/{store.lower()}-letak" in u]
+    out = generic + [u for u in out if u not in generic]
+    return out[:1] if store == "Kaufland" else out[:2]
 
 
 def cdn_pages(html, soup):

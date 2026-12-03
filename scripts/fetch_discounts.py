@@ -2,7 +2,7 @@
 """Собирает продуктовые акции магазина из листовки и сохраняет в data/discounts.json.
 
 Использование: python scripts/fetch_discounts.py Lidl|Kaufland|Billa
-Нужна переменная окружения ANTHROPIC_API_KEY.
+Нужна переменная окружения GEMINI_API_KEY (бесплатный ключ из Google AI Studio).
 """
 import base64
 import datetime as dt
@@ -13,14 +13,15 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from urllib.parse import urljoin
 
-import anthropic
 import requests
 from bs4 import BeautifulSoup
 from PIL import Image
 
-MODEL = os.environ.get("CLAUDE_MODEL", "claude-haiku-5-5")
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"] if m]
+API = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "discounts.json")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
@@ -32,8 +33,8 @@ HUBS = {
     "Billa": "https://www.billa.sk/letaky-a-akcie/letaky",
 }
 SKIP_WORDS = ("hracky", "kralovstvo", "nabytok", "spotrebny", "magazin", "parkside", "textil", "katalog")
-MAX_IMAGES = 60
-BATCH = 8
+MAX_IMAGES = 48
+BATCH = 16  # меньше запросов: у бесплатного тарифа маленький дневной лимит
 
 PROMPT = """Toto je časť letáku obchodu {store}. Vypíš VŠETKY akciové POTRAVINY a NÁPOJE (nie drogériu, oblečenie, náradie, elektroniku).
 Vráť IBA JSON pole objektov bez ďalšieho textu:
@@ -62,13 +63,31 @@ def parse_json_array(text):
     return [x for x in data if isinstance(x, dict) and x.get("name") and x.get("price") is not None]
 
 
-def ask(client, store, content):
-    msg = client.messages.create(
-        model=MODEL,
-        max_tokens=8000,
-        messages=[{"role": "user", "content": content + [{"type": "text", "text": PROMPT.format(store=store)}]}],
-    )
-    return parse_json_array("".join(b.text for b in msg.content if b.type == "text"))
+def ask(client, store, parts):
+    key = os.environ["GEMINI_API_KEY"]
+    body = {
+        "contents": [{"parts": parts + [{"text": PROMPT.format(store=store)}]}],
+        "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
+    }
+    last = None
+    for model in MODELS:
+        for attempt in range(3):
+            r = requests.post(API.format(m=model), headers={"x-goog-api-key": key}, json=body, timeout=180)
+            if r.status_code == 200:
+                try:
+                    text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+                except (KeyError, IndexError):
+                    log(f"{model}: пустой ответ {r.text[:200]}")
+                    return []
+                time.sleep(15)  # не упираемся в лимит запросов в минуту
+                return parse_json_array(text)
+            last = f"{model}: {r.status_code} {r.text[:300]}"
+            log(last)
+            if r.status_code == 429 and "limit: 0" not in r.text and attempt < 2:
+                time.sleep(65)
+                continue
+            break
+    raise SystemExit("Gemini недоступен: " + str(last))
 
 
 def find_validity(text):
@@ -107,7 +126,7 @@ def billa(client):
         raise SystemExit("Billa: в PDF почти нет текста, нужен другой способ")
     items = []
     for i in range(0, len(text), 50000):
-        items += ask(client, "Billa", [{"type": "text", "text": text[i:i + 50000]}])
+        items += ask(client, "Billa", [{"text": text[i:i + 50000]}])
     return valid, items
 
 
@@ -162,8 +181,7 @@ def to_block(data):
     im.thumbnail((1600, 1600))
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=85)
-    return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
-                                        "data": base64.b64encode(buf.getvalue()).decode()}}
+    return {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}}
 
 
 def image_store(client, store):
@@ -209,7 +227,7 @@ def main():
     store = sys.argv[1] if len(sys.argv) > 1 else ""
     if store not in HUBS:
         raise SystemExit("Используй: fetch_discounts.py Lidl|Kaufland|Billa")
-    client = anthropic.Anthropic()
+    client = None
     valid, items = billa(client) if store == "Billa" else image_store(client, store)
     items = dedupe(items)
     log(f"{store}: акций найдено {len(items)}")

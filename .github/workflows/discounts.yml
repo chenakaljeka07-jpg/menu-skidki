@@ -32,7 +32,7 @@ jobs:
       - name: Установка зависимостей
         run: |
           sudo apt-get update -y && sudo apt-get install -y poppler-utils
-          pip install anthropic requests beautifulsoup4 pillow
+          pip install requests beautifulsoup4 pillow
       - name: Выбор магазина
         id: s
         run: |
@@ -47,7 +47,7 @@ jobs:
           fi
       - name: Собрать акции
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/fetch_discounts.py "${{ steps.s.outputs.store }}"
       - name: Сохранить
         run: |

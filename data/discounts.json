@@ -1434,6 +1434,104 @@
      "note": null
     }
    ]
+  },
+  "Lidl": {
+   "valid_from": "2026-12-07",
+   "valid_to": "2026-12-07",
+   "fetched": "2026-12-07T16:35:25Z",
+   "items": [
+    {
+     "name": "Čučoriedky",
+     "qty": "125 g",
+     "price": 1.89,
+     "old_price": 2.49,
+     "note": null
+    },
+    {
+     "name": "Čučoriedky",
+     "qty": "125 g",
+     "price": 1.79,
+     "old_price": 2.49,
+     "note": "S Lidl Plus"
+    },
+    {
+     "name": "Kokteilové paradajky kríčkové",
+     "qty": "500 g",
+     "price": 1.49,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Kokteilové paradajky kríčkové",
+     "qty": "500 g",
+     "price": 1.39,
+     "old_price": 2.99,
+     "note": "S Lidl Plus"
+    },
+    {
+     "name": "Kurča celé",
+     "qty": "1 kg",
+     "price": 2.39,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Kurča celé",
+     "qty": "1 kg",
+     "price": 2.19,
+     "old_price": 2.99,
+     "note": "S Lidl Plus"
+    },
+    {
+     "name": "Bravčové karé",
+     "qty": "1 kg",
+     "price": 2.99,
+     "old_price": 5.49,
+     "note": "Dlhodobo zlacnené"
+    },
+    {
+     "name": "Hera Margarín",
+     "qty": "250 g",
+     "price": 0.79,
+     "old_price": 1.19,
+     "note": null
+    },
+    {
+     "name": "Hera Margarín",
+     "qty": "250 g",
+     "price": 0.75,
+     "old_price": 1.19,
+     "note": "S Lidl Plus"
+    },
+    {
+     "name": "Hellmann's Tatárska omáčka / Majonéza",
+     "qty": "625 ml",
+     "price": 2.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Hellmann's Tatárska omáčka / Majonéza",
+     "qty": "625 ml",
+     "price": 2.59,
+     "old_price": 2.99,
+     "note": "S Lidl Plus"
+    },
+    {
+     "name": "Vinea",
+     "qty": "1.5 l",
+     "price": 1.15,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Nicolaus Vodka Copper",
+     "qty": "0.7 l",
+     "price": 6.99,
+     "old_price": null,
+     "note": "Limitovaná edícia"
+    }
+   ]
   }
  }
 }

@@ -1,15 +1,176 @@
 {
  "stores": {
   "Billa": {
-   "valid_from": "2026-12-09",
-   "valid_to": "2026-12-15",
-   "fetched": "2026-12-09T18:42:09Z",
+   "valid_from": "2026-12-16",
+   "valid_to": "2026-12-27",
+   "fetched": "2026-12-16T15:51:53Z",
    "items": [
+    {
+     "name": "Banány voľné",
+     "qty": "1 kg",
+     "price": 0.79,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Bravčové karé fileta s kožou bez kosti vákuovo balená",
+     "qty": "1 kg",
+     "price": 2.99,
+     "old_price": 5.49,
+     "note": null
+    },
+    {
+     "name": "Losos fileta s kožou",
+     "qty": "100 g",
+     "price": 1.19,
+     "old_price": 2.29,
+     "note": null
+    },
     {
      "name": "Pomaranče voľné",
      "qty": "1 kg",
      "price": 1.19,
      "old_price": 2.19,
+     "note": null
+    },
+    {
+     "name": "Kuracie rezne Hyza",
+     "qty": "1 kg",
+     "price": 4.69,
+     "old_price": 6.79,
+     "note": null
+    },
+    {
+     "name": "Údená bravčová krkovička",
+     "qty": "1 kg",
+     "price": 4.4,
+     "old_price": 6.99,
+     "note": null
+    },
+    {
+     "name": "Podstielkové vajcia M",
+     "qty": "30 ks",
+     "price": 4.99,
+     "old_price": 7.99,
+     "note": null
+    },
+    {
+     "name": "Raciol rastlinný olej repkový",
+     "qty": "1 l",
+     "price": 1.69,
+     "old_price": 2.99,
+     "note": "pri kúpe 2 ks (1+1)"
+    },
+    {
+     "name": "Davidoff instantná káva rôzne druhy",
+     "qty": "90 g/100 g",
+     "price": 5.99,
+     "old_price": 11.99,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Marlenka torta medová/čokoládová/škoricová",
+     "qty": "800 g",
+     "price": 6.99,
+     "old_price": 14.29,
+     "note": null
+    },
+    {
+     "name": "Coca-Cola rôzne druhy",
+     "qty": "2 l",
+     "price": 1.59,
+     "old_price": 2.99,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Pilsner Urquell svetlé pivo 12 % plechovka",
+     "qty": "4 × 0.5 l",
+     "price": 3.8,
+     "old_price": 6.09,
+     "note": null
+    },
+    {
+     "name": "Hubert De Luxe šumivé víno vybrané druhy",
+     "qty": "0.75 l",
+     "price": 4.39,
+     "old_price": 7.89,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Ananás Extra veľký",
+     "qty": "1 ks",
+     "price": 1.99,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Čučoriedky balené",
+     "qty": "125 g",
+     "price": 1.99,
+     "old_price": 2.69,
+     "note": null
+    },
+    {
+     "name": "Maliny balené",
+     "qty": "125 g",
+     "price": 2.29,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Clever citróny balené",
+     "qty": "500 g",
+     "price": 0.99,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Stolové hrozno biele bezkôstkové balené",
+     "qty": "500 g",
+     "price": 2.49,
+     "old_price": 3.29,
+     "note": null
+    },
+    {
+     "name": "Baby ananás",
+     "qty": "1 ks",
+     "price": 0.79,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Jablká červené sypané",
+     "qty": "1 kg",
+     "price": 1.29,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Grapefruit červený voľný",
+     "qty": "1 kg",
+     "price": 1.59,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Clever cibuľa",
+     "qty": "1 kg",
+     "price": 0.65,
+     "old_price": 0.89,
+     "note": null
+    },
+    {
+     "name": "Sušené datle balené",
+     "qty": "180 g",
+     "price": 2.99,
+     "old_price": 4.99,
+     "note": null
+    },
+    {
+     "name": "Kapia voľná",
+     "qty": "1 kg",
+     "price": 2.69,
+     "old_price": 3.69,
      "note": null
     },
     {
@@ -20,192 +181,17 @@
      "note": null
     },
     {
-     "name": "Bravčová panenka chladená",
-     "qty": "1 kg",
-     "price": 5.69,
-     "old_price": 8.89,
-     "note": null
-    },
-    {
-     "name": "Kuracie rezne v ochrannej atmosfére",
-     "qty": "1 kg",
-     "price": 4.79,
-     "old_price": 7.19,
-     "note": null
-    },
-    {
-     "name": "Údená bravčová krkovička",
-     "qty": "1 kg",
-     "price": 4.99,
-     "old_price": 6.99,
-     "note": null
-    },
-    {
-     "name": "Tami Tatranské maslo 82 %",
-     "qty": "250 g",
-     "price": 1.55,
-     "old_price": 2.99,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "BILLA Premium vajcia M–L",
-     "qty": "10 ks",
-     "price": 2.49,
-     "old_price": 3.49,
-     "note": null
-    },
-    {
-     "name": "Tatra Salko zahustené mlieko sladené",
-     "qty": "397 g",
-     "price": 1.49,
-     "old_price": 2.19,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Babičkina voľba pšeničná múka",
-     "qty": "1 kg",
+     "name": "Šalát ľadový",
+     "qty": "1 ks",
      "price": 0.79,
-     "old_price": 1.39,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Raciol rastlinný olej repkový",
-     "qty": "5 l",
-     "price": 8.19,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Coca-Cola, Fanta, Sprite",
-     "qty": "1.5 l",
-     "price": 1.39,
-     "old_price": 2.39,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Nicolaus Extra jemná 35 %, 37,5 %",
-     "qty": "0.7 l",
-     "price": 6.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Nescafé Gold instantná káva",
-     "qty": "180 g/200 g",
-     "price": 6.99,
-     "old_price": 13.79,
-     "note": null
-    },
-    {
-     "name": "Mandarínky voľné",
-     "qty": "1 kg",
-     "price": 1.39,
-     "old_price": 2.59,
-     "note": null
-    },
-    {
-     "name": "Stolové hrozno biele bezkôstkové",
-     "qty": "500 g",
-     "price": 2.49,
-     "old_price": 3.59,
-     "note": null
-    },
-    {
-     "name": "Jablká červené ukladané",
-     "qty": "1 kg",
-     "price": 0.95,
      "old_price": 1.59,
      "note": null
     },
     {
-     "name": "Čučoriedky balené",
-     "qty": "125 g",
-     "price": 2.29,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Clever zemiaky prané balené",
-     "qty": "5 kg",
-     "price": 3.29,
-     "old_price": 4.49,
-     "note": null
-    },
-    {
-     "name": "Brokolica balená",
-     "qty": "500 g",
-     "price": 0.89,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "BILLA ready Šalát de luxe / Šalát sezónny / Toscana mix",
-     "qty": "130 g - 200 g",
-     "price": 1.09,
-     "old_price": 1.49,
-     "note": null
-    },
-    {
-     "name": "Chute Slovenska cibuľa žltá voľná",
-     "qty": "1 kg",
-     "price": 0.59,
-     "old_price": 0.99,
-     "note": null
-    },
-    {
-     "name": "Chute Slovenska rajčiaky kokteilové",
-     "qty": "400 g",
-     "price": 1.79,
-     "old_price": 3.49,
-     "note": null
-    },
-    {
-     "name": "Citróny voľné",
-     "qty": "1 kg",
-     "price": 0.85,
-     "old_price": 1.39,
-     "note": null
-    },
-    {
-     "name": "Chute Slovenska karotka praná voľná",
-     "qty": "1.99",
-     "price": 1.99,
-     "old_price": 2.99,
-     "note": null
-    },
-    {
-     "name": "Chute Slovenska kvasená kapusta vedierko",
-     "qty": "3 kg",
-     "price": 3.29,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "Hurmikaki",
+     "name": "Pomelo",
      "qty": "1 ks",
-     "price": 1.29,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Granátové jablko",
-     "qty": "1 ks",
-     "price": 0.69,
-     "old_price": 0.99,
-     "note": null
-    },
-    {
-     "name": "Pomaranč čokoládový",
-     "qty": "1 ks",
-     "price": 0.79,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Kivi ukladané",
-     "qty": "1 ks",
-     "price": 0.49,
-     "old_price": 0.59,
+     "price": 1.59,
+     "old_price": 2.39,
      "note": null
     },
     {
@@ -216,6 +202,13 @@
      "note": null
     },
     {
+     "name": "Liči voľné",
+     "qty": "100 g",
+     "price": 0.59,
+     "old_price": 0.82,
+     "note": null
+    },
+    {
      "name": "Avokádo",
      "qty": "1 ks",
      "price": 0.99,
@@ -223,35 +216,77 @@
      "note": null
     },
     {
-     "name": "Ananás",
+     "name": "Hurmikaki",
      "qty": "1 ks",
-     "price": 1.99,
-     "old_price": 2.49,
+     "price": 0.69,
+     "old_price": 1.39,
      "note": null
     },
     {
-     "name": "Kuracie stehná celé Domäsko",
+     "name": "Mandarínky voľné",
      "qty": "1 kg",
-     "price": 3.29,
+     "price": 0.99,
+     "old_price": 2.59,
+     "note": null
+    },
+    {
+     "name": "Papaya Formosa Extra veľká",
+     "qty": "1 ks",
+     "price": 4.99,
+     "old_price": 7.96,
+     "note": null
+    },
+    {
+     "name": "Kivi ukladané",
+     "qty": "1 ks",
+     "price": 0.35,
+     "old_price": 0.59,
+     "note": null
+    },
+    {
+     "name": "Granátové jablko",
+     "qty": "1 ks",
+     "price": 1.29,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Kuracie stehná celé Mäsiarov výber / Domäsko",
+     "qty": "1 kg",
+     "price": 3.19,
      "old_price": 3.89,
      "note": null
     },
     {
-     "name": "Kurča bez drobkov Domäsko",
+     "name": "Kurča Domäsko",
      "qty": "1 kg",
-     "price": 2.49,
-     "old_price": 2.99,
+     "price": 2.59,
+     "old_price": 3.79,
      "note": null
     },
     {
-     "name": "Farmárske kuracie stehná horné, dolné MIX Domäsko",
+     "name": "Kuracie stehná bez kosti a kože Farmatop / Hyza",
      "qty": "1 kg",
-     "price": 2.69,
-     "old_price": 4.39,
+     "price": 4.99,
+     "old_price": 6.89,
      "note": null
     },
     {
-     "name": "Kačica bez drobkov Hungerit",
+     "name": "Morčacie horné stehno bez kosti a kože Kubus",
+     "qty": "1 kg",
+     "price": 6.39,
+     "old_price": 7.69,
+     "note": null
+    },
+    {
+     "name": "Morčacie prsia bez kosti a kože Kubus",
+     "qty": "1 kg",
+     "price": 8.29,
+     "old_price": 9.79,
+     "note": null
+    },
+    {
+     "name": "Kačica Hungerit chladená",
      "qty": "1 kg",
      "price": 3.29,
      "old_price": 5.69,
@@ -265,94 +300,52 @@
      "note": null
     },
     {
-     "name": "Kačacia pečeň Foie gras",
+     "name": "Husacie prsia s kosťou a kožou",
      "qty": "100 g",
-     "price": 3.29,
-     "old_price": 4.69,
+     "price": 1.85,
+     "old_price": 2.19,
      "note": null
     },
     {
-     "name": "Morčacie prsia bez kosti a kože DMI",
-     "qty": "1 kg",
-     "price": 8.29,
-     "old_price": 9.79,
-     "note": null
-    },
-    {
-     "name": "Morčacie horné stehno bez kosti a kože Kubus",
-     "qty": "1 kg",
-     "price": 6.39,
-     "old_price": 7.69,
-     "note": null
-    },
-    {
-     "name": "Hovädzie zadné bez kosti Mäsiarov výber",
-     "qty": "1 kg",
-     "price": 12.9,
-     "old_price": 14.49,
-     "note": null
-    },
-    {
-     "name": "Hovädzie plece Kostelecké uzeniny",
-     "qty": "1 kg",
-     "price": 11.5,
-     "old_price": 12.99,
-     "note": null
-    },
-    {
-     "name": "Mletý prípravok z hovädzieho mäsa",
-     "qty": "440 g",
-     "price": 4.99,
-     "old_price": 5.99,
-     "note": null
-    },
-    {
-     "name": "Bravčové stehno bez kosti",
-     "qty": "1 kg",
+     "name": "Kačacia pečeň foie gras",
+     "qty": "100 g",
      "price": 2.99,
-     "old_price": 5.49,
+     "old_price": null,
      "note": null
     },
     {
-     "name": "Bravčový bok bez kosti s kožou",
+     "name": "Hovädzie mäso na guláš Mäsiarov výber",
+     "qty": "400 g",
+     "price": 4.76,
+     "old_price": 5.79,
+     "note": null
+    },
+    {
+     "name": "Bravčová panenka chladená",
      "qty": "1 kg",
-     "price": 4.49,
-     "old_price": 7.19,
+     "price": 5.99,
+     "old_price": 8.89,
      "note": null
     },
     {
-     "name": "Králik mladý celý Mäsiarov výber",
+     "name": "Bravčové stehno bez kosti chladené",
      "qty": "1 kg",
-     "price": 7.79,
-     "old_price": 9.39,
+     "price": 3.39,
+     "old_price": 5.79,
      "note": null
     },
     {
-     "name": "Polievková zmes hovädzie mäso a bravčové kosti Mäsiarov výber",
-     "qty": "1 kg",
-     "price": 5.79,
-     "old_price": 7.69,
+     "name": "Hovädzí wagyu steak vákuovo balený",
+     "qty": "200 g",
+     "price": 8.5,
+     "old_price": 10.9,
      "note": null
     },
     {
-     "name": "Anglická slanina",
-     "qty": "250 g",
-     "price": 3.49,
-     "old_price": 4.59,
-     "note": null
-    },
-    {
-     "name": "Údené bravčové plece rolované",
-     "qty": "1 kg",
-     "price": 3.9,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "Poctivé párky",
-     "qty": "180 g",
-     "price": 2.99,
-     "old_price": 3.99,
+     "name": "Hovädzí steak vysoká roštenka Kostelecké uzeniny",
+     "qty": "100 g",
+     "price": 1.65,
+     "old_price": 1.9,
      "note": null
     },
     {
@@ -363,1131 +356,1250 @@
      "note": null
     },
     {
-     "name": "Pečeňová paštéta",
-     "qty": "140 g",
-     "price": 1.69,
-     "old_price": 2.29,
+     "name": "Tatársky biftek zo stehna Polička",
+     "qty": "200 g",
+     "price": 3.59,
+     "old_price": 4.39,
      "note": null
     },
     {
-     "name": "La Grande Berto šunka",
+     "name": "Údená slanina s kožou",
+     "qty": "100 g",
+     "price": 0.49,
+     "old_price": 0.85,
+     "note": null
+    },
+    {
+     "name": "Zipser párky",
      "qty": "100 g",
      "price": 0.99,
-     "old_price": 1.39,
+     "old_price": 1.79,
      "note": null
     },
     {
-     "name": "Gurmán šunka",
+     "name": "Chopok saláma",
      "qty": "100 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Vysočina saláma",
-     "qty": "100 g",
-     "price": 0.69,
-     "old_price": 0.89,
+     "price": 1.09,
+     "old_price": 1.29,
      "note": null
     },
     {
-     "name": "Kostelecké uzeniny Hermín",
-     "qty": "100 g",
-     "price": 1.59,
-     "old_price": 2.45,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "BILLA Debrecínska pečienka",
-     "qty": "150 g",
-     "price": 2.49,
-     "old_price": 2.99,
-     "note": null
-    },
-    {
-     "name": "Nátierka šunková pena",
+     "name": "Maťko šunková pena",
      "qty": "100 g",
      "price": 0.69,
      "old_price": 1.29,
      "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "Maťko ŠMAK",
-     "qty": "130 g",
-     "price": 1.39,
-     "old_price": 2.29,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Snackid klasik",
-     "qty": "80 g",
-     "price": 1.49,
-     "old_price": 1.99,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Wrap Caesar",
-     "qty": "155 g",
-     "price": 2.75,
-     "old_price": 3.25,
+     "name": "Zipser šunka",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": 1.89,
      "note": null
     },
     {
-     "name": "Ristorante mrazená pizza Quattro Formaggi, Prosciutto",
-     "qty": "340 g",
-     "price": 1.99,
+     "name": "Cisárska šunka",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": 1.29,
+     "note": null
+    },
+    {
+     "name": "BILLA extra jemná saláma",
+     "qty": "100 g",
+     "price": 1.39,
+     "old_price": 1.79,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Rímska šunka s medom Kostelecké uzeniny",
+     "qty": "100 g",
+     "price": 1.89,
+     "old_price": 2.45,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Hermín krájaný",
+     "qty": "100 g",
+     "price": 1.89,
+     "old_price": 2.45,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Treska v majonéze exklusiv",
+     "qty": "200 g",
+     "price": 1.39,
+     "old_price": 2.79,
+     "note": "pri kúpe 2 ks (1+1)"
+    },
+    {
+     "name": "BILLA Easy šunková bageta",
+     "qty": "220 g",
+     "price": 2.89,
+     "old_price": 3.29,
+     "note": null
+    },
+    {
+     "name": "Bonduelle mrazená zelenina rôzne druhy",
+     "qty": "300 g",
+     "price": 1.09,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Gazdovská žemľa so šunkou, slaninou a salámou",
-     "qty": "1 ks",
+     "name": "Parížsky šalát premium",
+     "qty": "100 g",
+     "price": 0.69,
+     "old_price": 0.95,
+     "note": null
+    },
+    {
+     "name": "Häagen-Dazs zmrzlina rôzne druhy",
+     "qty": "460 ml",
+     "price": 4.59,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Nowaco obaľovaný syr",
+     "qty": "400 g",
+     "price": 3.29,
+     "old_price": 4.59,
+     "note": null
+    },
+    {
+     "name": "Bageta dopečená",
+     "qty": "220 g",
+     "price": 0.49,
+     "old_price": 0.65,
+     "note": null
+    },
+    {
+     "name": "Kaizerka natural",
+     "qty": "55 g",
+     "price": 0.08,
+     "old_price": 0.12,
+     "note": "pri kúpe od 8 ks"
+    },
+    {
+     "name": "Cesnaková bageta",
+     "qty": "165 g",
+     "price": 0.69,
+     "old_price": 0.92,
+     "note": null
+    },
+    {
+     "name": "Hot dog",
+     "qty": "96 g",
+     "price": 0.45,
+     "old_price": 0.58,
+     "note": null
+    },
+    {
+     "name": "Pinsa šunka-syr-kukurica",
+     "qty": "140 g",
+     "price": 1.09,
+     "old_price": 1.29,
+     "note": null
+    },
+    {
+     "name": "Chute Slovenska Bratislavský rožok orechový/makový",
+     "qty": "200 g",
+     "price": 2.69,
+     "old_price": 3.29,
+     "note": null
+    },
+    {
+     "name": "Croissant zakrivený",
+     "qty": "85 g",
      "price": 0.79,
      "old_price": 0.99,
      "note": null
     },
     {
-     "name": "Pletenka s cmarom",
+     "name": "Kváskový slovenský chlieb",
+     "qty": "405 g",
+     "price": 1.39,
+     "old_price": 1.79,
+     "note": null
+    },
+    {
+     "name": "Praclíková koruna",
+     "qty": "300 g",
+     "price": 1.39,
+     "old_price": 1.69,
+     "note": null
+    },
+    {
+     "name": "Donut škoricový s jablkovou náplňou",
      "qty": "65 g",
-     "price": 0.29,
-     "old_price": 0.36,
-     "note": null
-    },
-    {
-     "name": "Kaizerka",
-     "qty": "50 g",
-     "price": 0.17,
-     "old_price": 0.23,
-     "note": "pri kúpe od 4 ks"
-    },
-    {
-     "name": "Korn bageta",
-     "qty": "115 g",
-     "price": 0.29,
-     "old_price": 0.4,
-     "note": null
-    },
-    {
-     "name": "Bagetka s kváskom",
-     "qty": "85 g",
-     "price": 0.59,
-     "old_price": 0.79,
-     "note": null
-    },
-    {
-     "name": "Čokoládová rolka",
-     "qty": "58 g",
-     "price": 0.44,
+     "price": 0.39,
      "old_price": 0.49,
      "note": null
     },
     {
-     "name": "Taštička špenát – niva",
-     "qty": "55 g",
-     "price": 0.33,
-     "old_price": 0.37,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Pšeničný chlieb s kváskom",
-     "qty": "427 g",
-     "price": 1.49,
-     "old_price": 1.95,
-     "note": null
-    },
-    {
-     "name": "Donut s čokoládovou príchuťou",
-     "qty": "55 g",
-     "price": 0.32,
-     "old_price": 0.39,
-     "note": null
-    },
-    {
-     "name": "Minišiška s nugátom",
-     "qty": "25 g",
-     "price": 0.25,
-     "old_price": 0.33,
-     "note": "pri kúpe od 3 ks"
-    },
-    {
-     "name": "Chute Slovenska vianočka",
+     "name": "Ölz vianočka",
      "qty": "500 g",
-     "price": 1.89,
-     "old_price": 2.39,
+     "price": 2.29,
+     "old_price": 4.09,
      "note": null
     },
     {
-     "name": "Hrebeň granátové jablko",
-     "qty": "85 g",
-     "price": 0.45,
-     "old_price": 0.55,
-     "note": null
-    },
-    {
-     "name": "XL puding so slivkovým lekvárom",
-     "qty": "85 g",
-     "price": 0.59,
-     "old_price": 0.79,
-     "note": null
-    },
-    {
-     "name": "Danone Activia jogurt",
+     "name": "Král sýrů Hermelín Originál rôzne druhy",
      "qty": "120 g",
-     "price": 0.49,
-     "old_price": 0.79,
-     "note": "pri kúpe od 2 ks"
+     "price": 1.04,
+     "old_price": 2.09,
+     "note": "pri kúpe 2 ks (1+1)"
     },
     {
-     "name": "Pribináček tvarohovo-smotanový dezert",
-     "qty": "125 g",
-     "price": 0.69,
-     "old_price": 1.39,
-     "note": "1+1 zdarma pri kúpe 2 ks"
-    },
-    {
-     "name": "Nika termix do vrecka",
-     "qty": "80 g",
-     "price": 0.35,
-     "old_price": 0.49,
-     "note": null
-    },
-    {
-     "name": "Müller Müllermilch mliečny nápoj",
-     "qty": "400 g",
-     "price": 0.72,
-     "old_price": 1.45,
-     "note": "1+1 zdarma pri kúpe 2 ks"
-    },
-    {
-     "name": "Zvolenský smotanový jogurt ochutený",
-     "qty": "145 g",
-     "price": 0.35,
-     "old_price": 0.62,
-     "note": "pri kúpe od 3 ks"
-    },
-    {
-     "name": "Rajo Acidko biele",
-     "qty": "450 g",
-     "price": 0.59,
-     "old_price": 0.99,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Tami Tatranské mlieko 3,6 % čerstvé",
-     "qty": "1 l",
-     "price": 1.15,
-     "old_price": 1.45,
-     "note": null
-    },
-    {
-     "name": "Karička črievko",
+     "name": "Zlatý syr eidam 45 %",
      "qty": "100 g",
-     "price": 0.89,
-     "old_price": 1.65,
+     "price": 0.69,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Milsy Bánovecká parenica údená/neúdená",
+     "qty": "108 g - 110 g",
+     "price": 1.29,
+     "old_price": 2.19,
      "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "Syrokrém Smotanela XXL klasik",
-     "qty": "200 g",
-     "price": 1.69,
+     "name": "Karička Maxi",
+     "qty": "240 g",
+     "price": 2.49,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Tekovský salámový syr údený, neúdený",
-     "qty": "100 g",
+     "name": "Zottarella",
+     "qty": "125 g",
      "price": 0.99,
-     "old_price": 1.55,
+     "old_price": 1.89,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Bambino Maxi črievko",
+     "qty": "140 g",
+     "price": 1.49,
+     "old_price": 2.29,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Liptov plátky rôzne druhy",
+     "qty": "90 g",
+     "price": 1.35,
+     "old_price": null,
      "note": null
     },
     {
-     "name": "Liptov bryndza",
-     "qty": "110 g",
-     "price": 1.39,
-     "old_price": 2.09,
+     "name": "Rajo Cottage Cheese biely",
+     "qty": "180 g",
+     "price": 0.99,
+     "old_price": 1.49,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Kiri",
+     "qty": "200 g",
+     "price": 2.69,
+     "old_price": 3.89,
      "note": null
     },
     {
-     "name": "Gazda nite",
-     "qty": "120 g",
-     "price": 1.55,
+     "name": "Rama maslová",
+     "qty": "400 g",
+     "price": 1.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Milsy Bánovecký smotanový jogurt ochutený rôzne druhy",
+     "qty": "145 g",
+     "price": 0.39,
+     "old_price": 0.75,
+     "note": "pri kúpe od 3 ks"
+    },
+    {
+     "name": "Milko Grécky jogurt biely",
+     "qty": "140 g",
+     "price": 0.55,
+     "old_price": 0.75,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Madeta Lipánek tvarohovo-smotanový dezert rôzne druhy",
+     "qty": "130 g",
+     "price": 0.69,
+     "old_price": 1.15,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Tami smotanový jogurt biely",
+     "qty": "350 g",
+     "price": 0.79,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Chute Slovenska mlieko 3,5 % trvanlivé",
+     "qty": "1 l",
+     "price": 0.79,
+     "old_price": 1.29,
+     "note": "pri kúpe od 4 ks"
+    },
+    {
+     "name": "Zvolenský jogurt grécky typ biely s trstinovým cukrom",
+     "qty": "320 g",
+     "price": 0.99,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Rajo Acidko biele rôzne druhy",
+     "qty": "950 g",
+     "price": 0.99,
+     "old_price": 1.79,
+     "note": null
+    },
+    {
+     "name": "Danone Actimel jogurtový nápoj rôzne druhy",
+     "qty": "4 × 100 g",
+     "price": 1.59,
+     "old_price": 2.59,
+     "note": null
+    },
+    {
+     "name": "Ehrmann High Protein skyr biely",
+     "qty": "450 g",
+     "price": 1.49,
      "old_price": 1.99,
      "note": null
     },
     {
-     "name": "Chute Slovenska pirohy",
-     "qty": "1 kg",
-     "price": 3.29,
-     "old_price": 4.49,
+     "name": "Tami Tatranské Bio mlieko 3,6 % čerstvé",
+     "qty": "1 l",
+     "price": 1.19,
+     "old_price": 2.99,
      "note": null
     },
     {
-     "name": "Mylord steak z tuniaka mrazený",
-     "qty": "237 g",
-     "price": 3.79,
-     "old_price": 4.59,
-     "note": null
-    },
-    {
-     "name": "BILLA filety z Aljašskej tresky",
-     "qty": "475 g",
-     "price": 3.29,
+     "name": "Chute Slovenska kvasená kapusta vedierko",
+     "qty": "3 kg",
+     "price": 3.39,
      "old_price": 4.99,
      "note": null
     },
     {
-     "name": "BILLA krevety lúpané",
-     "qty": "225 g",
-     "price": 3.99,
-     "old_price": 5.59,
+     "name": "Sušené hríby dubáky",
+     "qty": "30 g",
+     "price": 2.99,
+     "old_price": 3.49,
+     "note": null
+    },
+    {
+     "name": "Klobása Gašparík",
+     "qty": "100 g",
+     "price": 1.09,
+     "old_price": 1.39,
+     "note": null
+    },
+    {
+     "name": "Bravčové plece bez kosti chladené",
+     "qty": "1 kg",
+     "price": 2.99,
+     "old_price": 4.69,
+     "note": null
+    },
+    {
+     "name": "BILLA filé z Aljašskej tresky",
+     "qty": "400 g",
+     "price": 3.49,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "BILLA rybie prsty",
+     "qty": "450 g",
+     "price": 2.99,
+     "old_price": 3.49,
      "note": null
     },
     {
      "name": "Filé z lososa",
      "qty": "3 × 100 g",
      "price": 3.99,
-     "old_price": 7.29,
-     "note": null
-    },
-    {
-     "name": "Encián mäkký zrejúci syr",
-     "qty": "110 g",
-     "price": 0.89,
-     "old_price": 1.65,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Nowaco rybie porcie",
-     "qty": "400 g",
-     "price": 2.89,
-     "old_price": 5.39,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Rio mare tuniak vo vlastnej šťave",
-     "qty": "3 × 80 g",
-     "price": 4.19,
-     "old_price": 8.89,
-     "note": null
-    },
-    {
-     "name": "Opavia Zlaté Esíčka sušienky",
-     "qty": "220 g",
-     "price": 1.25,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Milka Minis",
-     "qty": "150 g – 175 g",
-     "price": 1.69,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Milka čokoláda",
-     "qty": "250 g – 300 g",
-     "price": 3.89,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "PEPE chrumky s príchuťou šunky",
-     "qty": "100 g",
-     "price": 0.79,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Mogyi popcorn solený, maslový",
-     "qty": "100 g",
-     "price": 0.89,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Lučina svěží",
-     "qty": "80 g",
-     "price": 0.79,
-     "old_price": 1.19,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Flora Gold",
-     "qty": "400 g",
-     "price": 1.99,
-     "old_price": 2.09,
-     "note": null
-    },
-    {
-     "name": "Zlatý syr Eidam 45 %",
-     "qty": "100 g",
-     "price": 0.49,
-     "old_price": 0.99,
-     "note": "platí len 9. 12."
-    },
-    {
-     "name": "Mistral ovocný čaj",
-     "qty": "20 g – 50 g",
-     "price": 1.45,
-     "old_price": 2.49,
-     "note": "platí len 10. 12."
-    },
-    {
-     "name": "Kostelecký uherák",
-     "qty": "380 g",
-     "price": 3.95,
-     "old_price": 6.99,
-     "note": "platí len 11. 12."
-    },
-    {
-     "name": "Marlenka torta medová, čokoládová, škoricová",
-     "qty": "800 g",
-     "price": 8.89,
-     "old_price": 14.29,
-     "note": "platí len 12. 12."
-    },
-    {
-     "name": "Cappy džús",
-     "qty": "1 l",
-     "price": 1.69,
-     "old_price": 2.99,
-     "note": "platí len 13. 12."
-    },
-    {
-     "name": "Raffaello oblátka s náplňou",
-     "qty": "150 g",
-     "price": 3.89,
-     "old_price": 6.49,
-     "note": "platí len 14. 12."
-    },
-    {
-     "name": "Sušené datle balené",
-     "qty": "180 g",
-     "price": 2.79,
-     "old_price": 3.99,
-     "note": "platí len 15. 12."
-    },
-    {
-     "name": "Liptov parenica údená/neúdená",
-     "qty": "105 g/109 g",
-     "price": 1.39,
+     "name": "Chute Slovenska zemiaky neskoré prané",
+     "qty": "2 kg",
+     "price": 1.49,
      "old_price": 2.39,
-     "note": "pri kúpe od 2 ks"
+     "note": null
     },
     {
-     "name": "Schwarzwaldská šunka",
-     "qty": "100 g",
-     "price": 1.29,
-     "old_price": 1.75,
-     "note": "S kupónom v aplikácii 1.19 €"
-    },
-    {
-     "name": "Pancetta slaninové kocky",
-     "qty": "110 g",
-     "price": 1.69,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 1.29 €"
-    },
-    {
-     "name": "Karička Eidam plátky XXL",
-     "qty": "150 g",
-     "price": 1.69,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 1.59 €"
-    },
-    {
-     "name": "Lahôdkový šalát",
-     "qty": "100 g",
-     "price": 0.69,
-     "old_price": 0.85,
-     "note": "S kupónom v aplikácii 0.65 €"
-    },
-    {
-     "name": "Leerdammer Original",
-     "qty": "100 g",
-     "price": 1.39,
-     "old_price": 1.69,
-     "note": "S kupónom v aplikácii 1.19 €"
-    },
-    {
-     "name": "Président Cottage cheese original",
-     "qty": "180 g",
-     "price": 1.19,
-     "old_price": 1.99,
-     "note": "S kupónom v aplikácii 0.99 €"
-    },
-    {
-     "name": "Philadelphia natur",
-     "qty": "200 g",
-     "price": 1.99,
-     "old_price": 2.99,
-     "note": "S kupónom v aplikácii 1.79 €"
-    },
-    {
-     "name": "Viennetta",
-     "qty": "650 ml",
-     "price": 2.49,
-     "old_price": 4.99,
-     "note": "S kupónom v aplikácii 1.99 €"
-    },
-    {
-     "name": "Hamé chreník",
-     "qty": "160 g",
-     "price": 0.99,
-     "old_price": 1.39,
-     "note": "S kupónom v aplikácii 0.89 €"
-    },
-    {
-     "name": "Giana Pomace olivový olej",
-     "qty": "1 l",
-     "price": 4.99,
-     "old_price": 6.59,
-     "note": "S kupónom v aplikácii 3.89 €"
-    },
-    {
-     "name": "Bonduelle Zlatá kukurica",
-     "qty": "425 ml",
-     "price": 1.29,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 1.09 €"
-    },
-    {
-     "name": "Sweet family trstinový cukor",
+     "name": "Clever mrkva",
      "qty": "1 kg",
-     "price": 1.99,
-     "old_price": 3.99,
-     "note": "S kupónom v aplikácii 1.55 €"
+     "price": 0.85,
+     "old_price": 1.29,
+     "note": null
     },
     {
-     "name": "Granko instantný kakaový nápoj",
+     "name": "Hamé hrášok s mrkvou",
+     "qty": "330 g",
+     "price": 1.19,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Giana uhorky 6-9 cm",
+     "qty": "720 ml",
+     "price": 1.29,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Hellmann's tatárska omáčka / majonéza",
+     "qty": "500 ml",
+     "price": 2.39,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Radoma filety z aljašskej tresky Exklusiv",
      "qty": "400 g",
-     "price": 3.99,
+     "price": 3.59,
+     "old_price": 4.99,
+     "note": null
+    },
+    {
+     "name": "Mylord Hoki filety s kožou",
+     "qty": "450 g",
+     "price": 4.99,
      "old_price": null,
-     "note": "S kupónom v aplikácii 3.39 €"
+     "note": null
     },
     {
-     "name": "Orion Margot čokoládová tyčinka",
-     "qty": "80 g",
-     "price": 0.69,
-     "old_price": 1.15,
-     "note": "S kupónom v aplikácii 0.49 €"
+     "name": "Mylord steak z tuniaka mrazený",
+     "qty": "237 g",
+     "price": 3.79,
+     "old_price": 4.99,
+     "note": null
     },
     {
-     "name": "Baldovská minerálna voda",
-     "qty": "2 l",
-     "price": 0.45,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 0.39 €"
-    },
-    {
-     "name": "Topoľčianky Tradičné ríbezľové víno",
-     "qty": "1 l",
-     "price": 3.49,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 2.99 €"
-    },
-    {
-     "name": "Pringles Original",
-     "qty": "185 g",
-     "price": 2.29,
-     "old_price": 3.99,
-     "note": "S kupónom v aplikácii 1.89 €"
-    },
-    {
-     "name": "Savage Rabbit vodka 40 %",
-     "qty": "0.7 l",
-     "price": 12.99,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 11.99 €"
-    },
-    {
-     "name": "Johnnie Walker Red Label škótska whisky 40 %",
-     "qty": "0.7 l",
-     "price": 13.99,
-     "old_price": null,
-     "note": "S kupónom v aplikácii 12.99 €"
+     "name": "Tatra Salko zahustené mlieko sladené",
+     "qty": "397 g",
+     "price": 1.59,
+     "old_price": 2.19,
+     "note": "pri kúpe od 2 ks"
     },
     {
      "name": "Rajo smotana na šľahanie 33 %",
-     "qty": "180 ml",
+     "qty": "250 ml",
+     "price": 1.19,
+     "old_price": 1.85,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Rajo smotana kyslá 14 %",
+     "qty": "375 g",
      "price": 0.99,
-     "old_price": 1.49,
-     "note": "pri kúpe od 2 ks"
+     "old_price": 1.55,
+     "note": null
     },
     {
-     "name": "Rajo mlieko 1,5 % trvanlivé",
-     "qty": "1 l",
-     "price": 0.69,
-     "old_price": 1.25,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Madeta smotana kyslá 14 %",
+     "name": "Rajo ochutený tvaroh rôzne druhy",
      "qty": "250 g",
-     "price": 0.59,
-     "old_price": 1.19,
-     "note": "2+2 zdarma pri kúpe 4 ks"
+     "price": 0.99,
+     "old_price": 1.85,
+     "note": "pri kúpe od 2 ks"
     },
     {
      "name": "Fala pekárske droždie",
      "qty": "42 g",
-     "price": 0.24,
+     "price": 0.25,
      "old_price": 0.36,
-     "note": "2+1 zdarma pri kúpe 3 ks"
+     "note": null
     },
     {
-     "name": "Palmarin",
+     "name": "Hera",
      "qty": "250 g",
-     "price": 0.69,
-     "old_price": 1.29,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Agro Jesenice lístkové cesto",
-     "qty": "275 g",
-     "price": 0.99,
-     "old_price": 1.19,
+     "price": 0.79,
+     "old_price": 2.29,
      "note": null
     },
     {
-     "name": "BILLA mrazené maliny",
-     "qty": "200 g",
-     "price": 1.99,
-     "old_price": 2.49,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Rajo tvaroh odtučnený hrudkovitý",
-     "qty": "180 g",
-     "price": 1.39,
-     "old_price": 2.15,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Dr. Oetker vanilínový cukor",
-     "qty": "5 × 20 g",
-     "price": 0.55,
-     "old_price": 1.09,
-     "note": null
-    },
-    {
-     "name": "Orion horká poleva",
+     "name": "Orion čokoláda na varenie",
      "qty": "90 g",
-     "price": 1.09,
-     "old_price": 1.95,
+     "price": 1.19,
+     "old_price": null,
      "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "Dr. Oetker škoricový cukor",
-     "qty": "20 g",
-     "price": 0.16,
-     "old_price": 0.25,
-     "note": "pri kúpe od 2 ks"
+     "name": "D'arbo džem rôzne druhy",
+     "qty": "450 g",
+     "price": 3.99,
+     "old_price": null,
+     "note": null
     },
     {
-     "name": "Opavia piškóty",
-     "qty": "220 g",
-     "price": 1.49,
+     "name": "Emco mrazom sušené jahody",
+     "qty": "30 g",
+     "price": 2.29,
+     "old_price": 3.49,
+     "note": null
+    },
+    {
+     "name": "Nugeta lieskovo-oriešková / arašidová nátierka",
+     "qty": "340 g",
+     "price": 3.49,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Korunný / Sweet Family práškový cukor",
+     "qty": "500 g",
+     "price": 0.69,
      "old_price": null,
      "note": null
     },
     {
      "name": "Korunný cukor kryštálový",
      "qty": "1 kg",
-     "price": 0.79,
+     "price": 0.85,
      "old_price": 1.29,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Giana jahody v sladkom náleve",
-     "qty": "425 g",
-     "price": 0.99,
-     "old_price": 1.75,
      "note": null
     },
     {
-     "name": "BILLA Extra džem rôzne druhy",
-     "qty": "340 g",
-     "price": 1.69,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Medas med agátový",
-     "qty": "900 g",
-     "price": 6.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Leon liehovina 35 %",
-     "qty": "0.5 l",
-     "price": 1.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Nice bites ovocie sušené mrazom",
-     "qty": "30 g",
-     "price": 4.99,
-     "old_price": 6.29,
-     "note": null
-    },
-    {
-     "name": "Tatrakon Morca-Della omáčka na špagety",
-     "qty": "400 g",
-     "price": 1.59,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Erce cestoviny",
-     "qty": "200 g/250 g",
-     "price": 0.79,
-     "old_price": 1.25,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Farmer uhorky 6–9 cm",
-     "qty": "680 g",
-     "price": 1.19,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Bask ryža guľatozrnná",
+     "name": "Clever múka hladká, polohrubá, hrubá",
      "qty": "1 kg",
-     "price": 1.39,
-     "old_price": 1.75,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Dr. Oetker ryžová kaša",
-     "qty": "50 g – 52 g",
-     "price": 0.35,
-     "old_price": 0.82,
+     "price": 0.45,
+     "old_price": null,
      "note": null
     },
     {
-     "name": "Nestlé Fitness granola",
-     "qty": "300 g",
-     "price": 2.99,
+     "name": "Tina mleté vlašské orechy s cukrom",
+     "qty": "180 g",
+     "price": 2.49,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Thymos kakao na pečenie",
+     "qty": "100 g",
+     "price": 1.29,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Tina kokos strúhaný jemný",
+     "qty": "200 g",
+     "price": 1.69,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Mäspoma škorica mletá",
+     "qty": "20 g",
+     "price": 0.49,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Zlatý úľ kvetový med rôzne druhy",
+     "qty": "900 g",
+     "price": 3.59,
+     "old_price": 4.99,
+     "note": null
+    },
+    {
+     "name": "Vianočné oblátky",
+     "qty": "50 g",
+     "price": 0.49,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Vaječný likér Originál 15 %",
+     "qty": "0.5 l",
+     "price": 3.59,
+     "old_price": 4.29,
+     "note": null
+    },
+    {
+     "name": "Panzani cestoviny rôzne druhy",
+     "qty": "500 g",
+     "price": 1.49,
+     "old_price": 2.69,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "SOS ryža klasická, dlhozrnná",
+     "qty": "1 kg",
+     "price": 1.89,
+     "old_price": 2.69,
+     "note": null
+    },
+    {
+     "name": "Franz Josef Extra Virgin olivový olej",
+     "qty": "500 ml",
+     "price": 3.99,
      "old_price": null,
      "note": null
     },
     {
      "name": "Hamé nátierka rôzne druhy",
-     "qty": "48 g",
-     "price": 0.59,
-     "old_price": null,
+     "qty": "75 g",
+     "price": 0.49,
+     "old_price": 0.98,
+     "note": "pri kúpe 2 ks (1+1)"
+    },
+    {
+     "name": "Rio mare Insalatissime tuniakový šalát rôzne druhy",
+     "qty": "160 g",
+     "price": 1.99,
+     "old_price": 3.79,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Kubík ovocná kapsička rôzne druhy",
+     "qty": "100 g",
+     "price": 0.39,
+     "old_price": 0.65,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Fit kaša tradičná",
+     "qty": "50 g",
+     "price": 0.65,
+     "old_price": 0.76,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Hels chren najjemnejší",
+     "qty": "200 g",
+     "price": 1.09,
+     "old_price": 1.49,
      "note": null
     },
     {
-     "name": "Bell slnečnicový olej",
-     "qty": "1 l",
-     "price": 1.69,
+     "name": "Bonavita müsli rôzne druhy",
+     "qty": "700 g - 750 g",
+     "price": 2.59,
      "old_price": 3.29,
      "note": null
     },
     {
      "name": "Nestlé cereálie rôzne druhy",
-     "qty": "450 g",
-     "price": 1.79,
-     "old_price": 3.29,
+     "qty": "350 g - 400 g",
+     "price": 3.29,
+     "old_price": 5.39,
      "note": null
     },
     {
-     "name": "Giana tuniakový šalát rôzne druhy",
-     "qty": "185 g",
-     "price": 1.69,
-     "old_price": 2.69,
-     "note": null
-    },
-    {
-     "name": "Snickers, Twix, Mars čokoládové tyčinky",
-     "qty": "70 g – 75 g",
-     "price": 0.79,
-     "old_price": 1.49,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Mila polomáčané oblátky",
+     "name": "Max Sport proteínová tyčinka rôzne druhy",
      "qty": "50 g",
-     "price": 0.65,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Jojo cukríky želé",
-     "qty": "80 g",
-     "price": 0.69,
-     "old_price": 1.25,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Toffifee White dezert",
-     "qty": "125 g",
-     "price": 1.79,
+     "price": 0.89,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Sedita Tatranky oblátky",
-     "qty": "33 g",
-     "price": 0.29,
-     "old_price": 0.51,
-     "note": "pri kúpe od 2 ks"
+     "name": "Heinz kukurica, hrášok, fazuľa",
+     "qty": "400 g",
+     "price": 1.19,
+     "old_price": 1.49,
+     "note": null
     },
     {
-     "name": "Manner Crunchies rôzne druhy",
-     "qty": "130 g",
+     "name": "Hellmann's kečup vybrané druhy",
+     "qty": "460 g - 477 g",
      "price": 1.99,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Lindt Nuxor Assortment pralinky",
-     "qty": "150 g",
-     "price": 7.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Milora výber praliniek dezert",
-     "qty": "400 g",
-     "price": 2.99,
-     "old_price": 3.29,
-     "note": null
-    },
-    {
-     "name": "Mila mini polomáčané oblátky",
-     "qty": "180 g",
-     "price": 3.69,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "Hello detská výživa",
-     "qty": "100 g",
-     "price": 0.39,
-     "old_price": 0.49,
-     "note": null
-    },
-    {
-     "name": "Popradský bylinný čaj rôzne druhy",
-     "qty": "22.5 g",
-     "price": 1.59,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Sušené hríby dubáky",
-     "qty": "30 g",
-     "price": 3.49,
-     "old_price": 4.39,
-     "note": null
-    },
-    {
-     "name": "Slovakia Vrúbky zemiakové lupienky",
-     "qty": "120 g",
+     "name": "Franz Josef tuniak v oleji rôzne druhy",
+     "qty": "170 g",
      "price": 1.49,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Lavazza Crema e Gusto Classico mletá káva",
+     "qty": "250 g",
+     "price": 5.99,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Slovakia tyčinky slaný snack",
-     "qty": "160 g",
-     "price": 1.09,
-     "old_price": 2.19,
+     "name": "Orbit žuvačky v dóze rôzne druhy",
+     "qty": "64 g",
+     "price": 2.29,
+     "old_price": 3.49,
      "note": null
     },
     {
-     "name": "Twistky pečený snack",
-     "qty": "160 g",
+     "name": "Kinder Surprise čokoládové vajíčko s prekvapením",
+     "qty": "20 g",
+     "price": 1.09,
+     "old_price": 1.69,
+     "note": null
+    },
+    {
+     "name": "Kávenky a Kakaové rezy rôzne druhy",
+     "qty": "50 g",
+     "price": 0.56,
+     "old_price": 0.75,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Lindt Excellence čokoláda vybrané druhy",
+     "qty": "100 g",
+     "price": 2.99,
+     "old_price": 5.89,
+     "note": null
+    },
+    {
+     "name": "Orion Študentská pečať čokoláda rôzne druhy",
+     "qty": "250 g",
+     "price": 3.39,
+     "old_price": 9.99,
+     "note": null
+    },
+    {
+     "name": "Lindt Lindor dezert rôzne druhy",
+     "qty": "200 g",
+     "price": 5.89,
+     "old_price": 9.99,
+     "note": null
+    },
+    {
+     "name": "Nimm2 Smilegummi želé cukríky rôzne druhy",
+     "qty": "90 g - 100 g",
+     "price": 0.75,
+     "old_price": 1.39,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Merci dezert rôzne druhy",
+     "qty": "250 g",
+     "price": 4.79,
+     "old_price": 6.99,
+     "note": null
+    },
+    {
+     "name": "Ferrero Rocher pralinky",
+     "qty": "200 g",
+     "price": 6.99,
+     "old_price": 9.99,
+     "note": null
+    },
+    {
+     "name": "BeBe Opavia sušienky jemné",
+     "qty": "130 g",
+     "price": 0.79,
+     "old_price": 1.49,
+     "note": null
+    },
+    {
+     "name": "BeBe Dobré ráno sušienky rôzne druhy",
+     "qty": "360 g",
+     "price": 2.19,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Pom-Bär Crizzlies original",
+     "qty": "155 g",
+     "price": 2.49,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Lay's zemiakové lupienky rôzne druhy",
+     "qty": "130 g",
      "price": 1.69,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Starbucks Nespresso kávové kapsuly",
-     "qty": "51 g – 57 g",
-     "price": 4.39,
+     "name": "Slovakia tyčinky zemiakové, syrové",
+     "qty": "80 g",
+     "price": 0.89,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Gazdovské zemiakové lupienky rôzne druhy",
+     "qty": "70 g",
+     "price": 1.19,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Eduscho Family mletá káva",
+     "qty": "250 g",
+     "price": 2.79,
      "old_price": 5.49,
+     "note": null
+    },
+    {
+     "name": "DRU tyčinky slané",
+     "qty": "495 g",
+     "price": 3.29,
+     "old_price": 5.49,
+     "note": null
+    },
+    {
+     "name": "Popradská Extra Špeciál mletá káva",
+     "qty": "250 g",
+     "price": 4.49,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Nescafé Classic instantná káva rôzne druhy",
+     "qty": "180 g - 200 g",
+     "price": 6.29,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Zlaté zrnko zrnková káva rôzne druhy",
+     "qty": "500 g",
+     "price": 11.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Nescafé Dolce Gusto kávové kapsuly vybrané druhy",
+     "qty": "88 g",
+     "price": 4.99,
+     "old_price": 7.29,
      "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "Popradská Crema espresso zrnková káva",
+     "name": "Eduscho zrnková káva rôzne druhy",
      "qty": "1 kg",
-     "price": 5.69,
-     "old_price": null,
+     "price": 15.99,
+     "old_price": 20.99,
      "note": null
     },
     {
-     "name": "Eduscho Mocca Grande mletá káva",
-     "qty": "2 × 250 g",
-     "price": 20.99,
-     "old_price": null,
-     "note": null
+     "name": "Budiš minerálna voda viac druhov",
+     "qty": "1.5 l",
+     "price": 0.39,
+     "old_price": 0.49,
+     "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "Tchibo Cafissimo kávové kapsuly",
-     "qty": "74 g – 78 g",
-     "price": 3.99,
-     "old_price": 8.5,
-     "note": null
+     "name": "Lucka dojčenská voda rôzne druhy",
+     "qty": "1.5 l",
+     "price": 0.49,
+     "old_price": 0.79,
+     "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "Tchibo Gold Selection zrnková káva",
-     "qty": "1 kg",
-     "price": 13.99,
-     "old_price": 29.99,
-     "note": null
+     "name": "Rajec ochutená minerálna voda viac druhov",
+     "qty": "1.5 l",
+     "price": 0.85,
+     "old_price": 1.39,
+     "note": "pri kúpe od 2 ks"
     },
     {
-     "name": "DrWitt nealkoholický nápoj",
-     "qty": "0.75 l",
+     "name": "Vitamin Well funkčný nápoj viac druhov",
+     "qty": "0.5 l",
+     "price": 1.49,
+     "old_price": 2.99,
+     "note": "pri kúpe 2 ks (1+1)"
+    },
+    {
+     "name": "Happy Day 100 % pomarančový džús",
+     "qty": "1 l",
+     "price": 1.69,
+     "old_price": 2.99,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Kofola viac druhov",
+     "qty": "1.5 l",
+     "price": 1.19,
+     "old_price": 1.99,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Relax 100 % jablkový džús",
+     "qty": "1 l",
      "price": 0.99,
-     "old_price": 1.85,
+     "old_price": 2.19,
      "note": null
     },
     {
-     "name": "Fatra prírodná zásaditá voda",
-     "qty": "1 l",
-     "price": 1.09,
-     "old_price": 1.35,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Magnesia Red ochutená minerálna voda",
-     "qty": "1.5 l",
-     "price": 1.25,
-     "old_price": 1.69,
-     "note": null
-    },
-    {
-     "name": "Lipton ľadový čaj",
-     "qty": "1.5 l",
-     "price": 1.29,
-     "old_price": 2.19,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Relax 100 % pomarančový džús",
-     "qty": "1 l",
-     "price": 1.29,
-     "old_price": 2.19,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Red Bull energetický nápoj",
-     "qty": "0.25 l",
-     "price": 1.29,
-     "old_price": 1.85,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Kofola rôzne druhy",
-     "qty": "2 l",
-     "price": 1.45,
-     "old_price": 2.25,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Caprio sirup",
+     "name": "Zlatá studňa sirup rôzne druhy",
      "qty": "0.7 l",
+     "price": 1.55,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Schweppes tonik rôzne druhy",
+     "qty": "1.5 l",
+     "price": 1.49,
+     "old_price": 2.25,
+     "note": null
+    },
+    {
+     "name": "Vinea rôzne druhy",
+     "qty": "1.5 l",
+     "price": 1.29,
+     "old_price": 2.05,
+     "note": null
+    },
+    {
+     "name": "Natur Farm sirup rôzne druhy",
+     "qty": "0.7 l",
+     "price": 2.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Monster energetický nápoj viac druhov",
+     "qty": "0.5 l",
+     "price": 1.45,
+     "old_price": 1.95,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Teekanne ovocný čaj rôzne druhy",
+     "qty": "35 g - 50 g",
      "price": 0.99,
+     "old_price": 1.85,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Lipton čierny čaj rôzne druhy",
+     "qty": "50 g",
+     "price": 1.24,
+     "old_price": 2.49,
+     "note": "pri kúpe 2 ks (1+1)"
+    },
+    {
+     "name": "Hell Ice Coffee rôzne druhy",
+     "qty": "0.25 l",
+     "price": 0.99,
+     "old_price": null,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Staropramen svetlé pivo 10 % plechovka",
+     "qty": "0.5 l",
+     "price": 0.65,
+     "old_price": 0.83,
+     "note": "pri kúpe od 6 ks"
+    },
+    {
+     "name": "Corgoň svetlé pivo 10 % PET",
+     "qty": "1.5 l",
+     "price": 1.39,
      "old_price": 1.99,
      "note": null
     },
     {
-     "name": "Rajec pramenitá voda",
-     "qty": "1.5 l",
-     "price": 0.45,
-     "old_price": 0.72,
-     "note": null
-    },
-    {
-     "name": "Jupí EXTRA sirup",
-     "qty": "0.7 l",
-     "price": 2.69,
-     "old_price": 3.59,
-     "note": null
-    },
-    {
-     "name": "Happy Day džús",
-     "qty": "1 l",
-     "price": 1.65,
+     "name": "Moscato De Luxe šumivý alkoholický nápoj rôzne druhy",
+     "qty": "0.75 l",
+     "price": 1.99,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Krušovice svetlé pivo 10 % plechovka",
-     "qty": "8 × 0.5 l",
-     "price": 3.99,
-     "old_price": 7.59,
-     "note": null
-    },
-    {
-     "name": "Budweiser Budvar svetlé pivo 10 % plechovka",
-     "qty": "0.5 l",
-     "price": 0.59,
-     "old_price": 1.09,
-     "note": "pri kúpe od 6 ks"
-    },
-    {
-     "name": "Birell, Birell Active nealkoholický radler, nealkoholické pivo",
-     "qty": "0.5 l",
-     "price": 0.79,
-     "old_price": 1.25,
-     "note": "pri kúpe od 2 ks"
-    },
-    {
-     "name": "Pilsner Urquell svetlé pivo 12 % fľaška",
-     "qty": "0.5 l",
-     "price": 0.99,
-     "old_price": 1.49,
-     "note": "pri kúpe od 4 ks"
-    },
-    {
-     "name": "Kelt svetlé pivo 10 % PET fľaša",
-     "qty": "1.5 l",
-     "price": 1.29,
-     "old_price": 1.89,
-     "note": null
-    },
-    {
-     "name": "Víno Valtice biele, červené, ružové víno",
+     "name": "Château Topoľčianky biele, červené, ružové víno",
      "qty": "0.75 l",
      "price": 2.99,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Vitis Galéria biele, červené, ružové víno",
+     "name": "Vášeň výber z hrozna biele, červené, ružové víno rôzne druhy",
      "qty": "0.75 l",
-     "price": 3.59,
-     "old_price": null,
+     "price": 3.99,
+     "old_price": 7.19,
      "note": null
     },
     {
-     "name": "Hubert Club šumivé víno",
+     "name": "Villa Vino Rača Pressburg biele, červené, ružové víno rôzne druhy",
      "qty": "0.75 l",
-     "price": 4.59,
-     "old_price": 6.69,
+     "price": 2.99,
+     "old_price": 4.39,
      "note": null
     },
     {
-     "name": "Absolut Premium vodka 40 %",
-     "qty": "0.7 l",
-     "price": 11.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Gordon's London dry gin / Pink 37,5 %",
-     "qty": "0.7 l",
-     "price": 12.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Fernet Stock bylinný likér Original 35 %, Citrus 27 %, Summer Orange 35 %",
-     "qty": "0.7 l",
-     "price": 10.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Grant's škótska whisky 40 %",
-     "qty": "0.7 l",
-     "price": 10.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Koniferum borovička 37,5 %",
+     "name": "Borec Borovička Original 38 %",
      "qty": "0.7 l",
      "price": 7.49,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Château Topoľčianky biele, červené víno",
-     "qty": "1 l",
-     "price": 2.49,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Ron Cariba rum slaný karamel, vanilka 37,5 %",
+     "name": "Finlandia vodka 40 %",
      "qty": "0.7 l",
      "price": 11.99,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Hennessy VS koňak 40 %",
-     "qty": "0.35 l",
-     "price": 17.99,
+     "name": "Becherovka Original bylinný likér 38 %, 20 %",
+     "qty": "0.5 l",
+     "price": 6.79,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Chateau Modra Terroir bobuľový výber",
+     "name": "Jägermeister bylinný likér 35 %, orange 33 %",
+     "qty": "0.7 l",
+     "price": 12.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "St. Nicolaus Klasik liehovina 38 %, 40 % rôzne druhy",
+     "qty": "0.7 l",
+     "price": 6.49,
+     "old_price": 9.99,
+     "note": null
+    },
+    {
+     "name": "Metaxa 5* brandy 38 %",
+     "qty": "0.7 l",
+     "price": 11.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Tullamore Dew írska whiskey 40 %, honey 35 %",
+     "qty": "0.7 l",
+     "price": 13.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Beefeater London dry gin 40 %",
+     "qty": "0.7 l",
+     "price": 13.99,
+     "old_price": 17.99,
+     "note": null
+    },
+    {
+     "name": "Château Topoľčianky Basic Line biele, červené, ružové víno",
      "qty": "0.75 l",
-     "price": 3.69,
-     "old_price": null,
+     "price": 2.49,
+     "old_price": 3.29,
      "note": null
     },
     {
-     "name": "Mc Intyre škótska whisky 3YO 40 %",
+     "name": "Villa Caste prosecco frizzante D.O.C.",
+     "qty": "0.75 l",
+     "price": 5.99,
+     "old_price": 8.49,
+     "note": null
+    },
+    {
+     "name": "Bumbu originál ochutená liehovina 40 %",
      "qty": "0.7 l",
-     "price": 8.49,
-     "old_price": 10.99,
+     "price": 29.99,
+     "old_price": 40.99,
      "note": null
     },
     {
-     "name": "Jack Daniel's Tennessee whiskey 40 %, Honey, Apple, Fire, Blackberry 35 %",
-     "qty": "0.7 l",
-     "price": 21.99,
-     "old_price": 28.99,
-     "note": null
+     "name": "Marca Italia mascarpone",
+     "qty": "250 g",
+     "price": 1.49,
+     "old_price": 2.19,
+     "note": "platí len 16. 12."
     },
     {
-     "name": "Moravské mäso",
+     "name": "Nice bites arašidy pražené nelúpané",
+     "qty": "400 g",
+     "price": 1.39,
+     "old_price": 2.49,
+     "note": "platí len 17. 12."
+    },
+    {
+     "name": "Ölz vianočka",
+     "qty": "500 g",
+     "price": 1.99,
+     "old_price": 4.09,
+     "note": "platí len 18. 12."
+    },
+    {
+     "name": "Vénusz slnečnicový olej",
+     "qty": "5 l",
+     "price": 8.99,
+     "old_price": 15.99,
+     "note": "platí len 19. 12."
+    },
+    {
+     "name": "Hovädzí wagyu steak vákuovo balený",
+     "qty": "200 g",
+     "price": 6.9,
+     "old_price": 10.9,
+     "note": "platí len 20. 12."
+    },
+    {
+     "name": "Tekovský salámový syr údený, neúdený",
      "qty": "100 g",
-     "price": 0.75,
-     "old_price": 1.29,
-     "note": "pultový predaj"
+     "price": 0.95,
+     "old_price": 1.55,
+     "note": "platí len 21. 12."
     },
     {
-     "name": "Bravčové karé bez kosti",
-     "qty": "1 kg",
-     "price": 2.95,
-     "old_price": 5.49,
-     "note": "chladené"
+     "name": "Čabajská klobása",
+     "qty": "100 g",
+     "price": 1.39,
+     "old_price": 1.99,
+     "note": "platí len 22. 12."
     },
     {
-     "name": "Grapefruit červený voľný",
+     "name": "BILLA filety z aljašskej tresky",
+     "qty": null,
+     "price": 2.49,
+     "old_price": null,
+     "note": "platí len 23. 12."
+    },
+    {
+     "name": "Nestville whisky 40 %",
+     "qty": "0.7 l",
+     "price": 9.99,
+     "old_price": null,
+     "note": "platí len 24. 12."
+    },
+    {
+     "name": "Schwarzwaldská šunka",
+     "qty": "100 g",
+     "price": 1.29,
+     "old_price": 1.75,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Niva Originál porcie",
+     "qty": "100 g",
+     "price": 1.39,
+     "old_price": 1.89,
+     "note": null
+    },
+    {
+     "name": "Dunajský ementáler",
+     "qty": "100 g",
+     "price": 1.39,
+     "old_price": 1.89,
+     "note": null
+    },
+    {
+     "name": "Baby morka vákuovo balená",
      "qty": "1 kg",
-     "price": 1.35,
+     "price": 5.99,
+     "old_price": 7.29,
+     "note": null
+    },
+    {
+     "name": "Kapor obyčajný podkovy",
+     "qty": "100 g",
+     "price": 1.05,
+     "old_price": 1.69,
+     "note": null
+    },
+    {
+     "name": "Losos fileta s kožou podkovičky",
+     "qty": "100 g",
+     "price": 1.79,
+     "old_price": 2.69,
+     "note": null
+    },
+    {
+     "name": "Pstruh lososovitý",
+     "qty": "100 g",
+     "price": 1.49,
+     "old_price": 1.79,
+     "note": null
+    },
+    {
+     "name": "Kapor obyčajný polky",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": 1.69,
+     "note": null
+    },
+    {
+     "name": "Zubáč fileta s kožou",
+     "qty": "100 g",
+     "price": 1.59,
+     "old_price": 1.89,
+     "note": null
+    },
+    {
+     "name": "Tuniak steak",
+     "qty": "100 g",
+     "price": 1.79,
+     "old_price": 2.19,
+     "note": null
+    },
+    {
+     "name": "Gašpárky",
+     "qty": "230 g",
+     "price": 1.95,
+     "old_price": 3.29,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Bravčová krkovička bez kosti chladená",
+     "qty": "1 kg",
+     "price": 3.89,
+     "old_price": 5.79,
+     "note": null
+    },
+    {
+     "name": "Kapusta kvasená",
+     "qty": "1,2 kg",
+     "price": 1.79,
      "old_price": 2.79,
      "note": null
     },
     {
-     "name": "Polievková zelenina",
-     "qty": "750 g",
-     "price": 1.49,
-     "old_price": 2.49,
+     "name": "Extra Mc Intyre škótska whisky 3YO, 40 %",
+     "qty": "0,7 l",
+     "price": 7.99,
+     "old_price": null,
      "note": null
     },
     {
-     "name": "Contello prosecco frizzante D.O.C",
-     "qty": "0.75 l",
-     "price": 2.69,
-     "old_price": null,
+     "name": "Jahody",
+     "qty": "250 g",
+     "price": 2.49,
+     "old_price": 4.99,
      "note": null
+    },
+    {
+     "name": "Rajo Tradičné maslo 82 %",
+     "qty": "250 g",
+     "price": 1.59,
+     "old_price": 2.49,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Magnesia minerálna voda",
+     "qty": "1,5 l",
+     "price": 0.49,
+     "old_price": 0.88,
+     "note": "pri kúpe od 2 ks"
+    },
+    {
+     "name": "Pringles slaný snack",
+     "qty": "165 g",
+     "price": 1.99,
+     "old_price": 3.89,
+     "note": "pri kúpe od 2 ks"
     }
    ]
   },

@@ -1534,2717 +1534,2409 @@
    ]
   },
   "Kaufland": {
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-17",
-   "fetched": "2026-12-24T12:13:16Z",
+   "valid_from": "2026-12-27",
+   "valid_to": "2026-12-27",
+   "fetched": "2026-12-31T12:57:42Z",
    "items": [
     {
-     "name": "Banány",
+     "name": "Bravčové stehno bez kosti",
      "qty": "1 kg",
-     "price": 1.09,
-     "old_price": 1.59,
-     "note": "s Kaufland Card 0.69"
-    },
-    {
-     "name": "Zemiaky konzumné žlté, varný typ A",
-     "qty": "2 kg balenie",
-     "price": 1.45,
-     "old_price": 2.49,
-     "note": null
-    },
-    {
-     "name": "Bravčové karé bez kosti, v celku",
-     "qty": "1 kg",
-     "price": 3.39,
+     "price": 3.19,
      "old_price": 5.49,
-     "note": "s Kaufland Card 2.79"
+     "note": "s Kaufland Card 2.99 pri nákupe nad 20 €"
     },
     {
-     "name": "Losos fileta s kožou",
-     "qty": "100 g",
-     "price": 1.39,
-     "old_price": 2.29,
-     "note": "s Kaufland Card 1.29"
-    },
-    {
-     "name": "Svetlý ležiak 4,4 % alk.",
-     "qty": "8 x 0,5 l",
-     "price": 6.99,
-     "old_price": 10.99,
+     "name": "Paradajky",
+     "qty": "1 kg balenie",
+     "price": 1.99,
+     "old_price": 3.29,
      "note": null
+    },
+    {
+     "name": "Hrozno tmavé bezjadierkové",
+     "qty": "500 g balenie",
+     "price": 2.19,
+     "old_price": 3.59,
+     "note": null
+    },
+    {
+     "name": "Gouda 48 %",
+     "qty": "100 g",
+     "price": 0.49,
+     "old_price": 0.89,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "La Grande šunka špeciál",
+     "qty": "100 g",
+     "price": 0.75,
+     "old_price": 1.39,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Parížsky šalát s lahôdkovou salámou",
+     "qty": "100 g",
+     "price": 0.22,
+     "old_price": 0.39,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Veka",
+     "qty": "400 g",
+     "price": 0.85,
+     "old_price": 1.09,
+     "note": null
+    },
+    {
+     "name": "Pringles Snack rôzne druhy",
+     "qty": "165 g",
+     "price": 2.39,
+     "old_price": 2.99,
+     "note": "s Kaufland Card 1.79"
     },
     {
      "name": "Limonáda rôzne druhy",
-     "qty": "2 l",
-     "price": 1.29,
-     "old_price": 1.69,
+     "qty": "1,5 l",
+     "price": 1.11,
+     "old_price": 1.99,
      "note": null
     },
     {
-     "name": "Vianočka",
-     "qty": "400 g",
-     "price": 1.89,
-     "old_price": 2.55,
-     "note": "s Kaufland Card 1.59"
-    },
-    {
-     "name": "Smotana na šľahanie 33 %",
-     "qty": "180 ml",
-     "price": 0.99,
-     "old_price": 1.59,
-     "note": "s Kaufland Card 0.88"
-    },
-    {
-     "name": "Ryža rôzne druhy",
-     "qty": "1 kg",
-     "price": 1.39,
-     "old_price": 1.69,
-     "note": null
-    },
-    {
-     "name": "Vodka alebo Liehovina rôzne druhy",
+     "name": "Írska whiskey alebo Liehovina",
      "qty": "0,7 l",
-     "price": 6.99,
-     "old_price": 9.99,
+     "price": 13.39,
+     "old_price": 17.99,
      "note": null
     },
     {
-     "name": "Kačica s drobami čerstvá, mladá",
-     "qty": "1 kg",
-     "price": 3.19,
-     "old_price": 5.15,
-     "note": "s Kaufland Card 2.79"
-    },
-    {
-     "name": "Kapor rybničný trup",
-     "qty": "100 g",
-     "price": 1.05,
-     "old_price": 1.59,
-     "note": "s Kaufland Card 0.95"
-    },
-    {
-     "name": "Uhorky rôzne druhy",
-     "qty": "670 g",
-     "price": 1.95,
-     "old_price": 3.89,
-     "note": "1+1 cena za 1 kus pri kúpe 2 kusov"
-    },
-    {
-     "name": "Šumivé víno rôzne druhy alebo Šumivý nealkoholický nápoj",
-     "qty": "0,75 l",
-     "price": 3.89,
-     "old_price": 5.59,
-     "note": "s Kaufland Card 3.49"
-    },
-    {
-     "name": "Jahody",
-     "qty": "250 g balenie",
-     "price": 2.89,
-     "old_price": 4.99,
-     "note": "s Kaufland Card 2.59"
-    },
-    {
-     "name": "Jablko Gala",
-     "qty": "1 kg",
-     "price": 0.99,
-     "old_price": 1.69,
-     "note": null
-    },
-    {
-     "name": "Hrozno biele bezjadierkové",
-     "qty": "500 g balenie",
-     "price": 2.29,
-     "old_price": 3.49,
-     "note": null
-    },
-    {
-     "name": "Mandarínky",
-     "qty": "1 kg",
-     "price": 0.99,
-     "old_price": 2.59,
-     "note": null
-    },
-    {
-     "name": "Paprika kapia",
-     "qty": "1 kg",
-     "price": 2.49,
-     "old_price": 3.69,
-     "note": null
-    },
-    {
-     "name": "Mrkva",
-     "qty": "1 kg balenie",
-     "price": 0.79,
-     "old_price": 1.39,
-     "note": null
-    },
-    {
-     "name": "Ananás",
-     "qty": "1 kus",
-     "price": 1.49,
-     "old_price": 3.39,
-     "note": "s Kaufland Card 1.39"
-    },
-    {
-     "name": "Citróny",
-     "qty": "750 g balenie",
-     "price": 1.29,
-     "old_price": 2.19,
-     "note": null
-    },
-    {
-     "name": "Šampiňóny krémové",
-     "qty": "250 g balenie",
-     "price": 0.79,
-     "old_price": 1.19,
-     "note": null
-    },
-    {
-     "name": "Maliny",
-     "qty": "125 g balenie",
-     "price": 1.99,
-     "old_price": 2.99,
-     "note": null
-    },
-    {
-     "name": "Cibuľa žltá",
-     "qty": "1 kg balenie",
-     "price": 0.59,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Paradajky Miniroma",
-     "qty": "250 g balenie",
-     "price": 0.69,
+     "name": "Maslo 82 %",
+     "qty": "250 g",
+     "price": 1.09,
      "old_price": 1.49,
      "note": null
     },
     {
-     "name": "Kapusta kvasená",
-     "qty": "3 kg balenie",
-     "price": 2.99,
-     "old_price": 4.99,
-     "note": null
+     "name": "Parenica 37 % rôzne druhy",
+     "qty": "105 - 109 g",
+     "price": 1.15,
+     "old_price": 2.29,
+     "note": "cena za 1 kus pri kúpe 2 kusov (1+1)"
     },
     {
-     "name": "Šalát s korienkami hlávkový alebo farebný mix",
-     "qty": "1 kus",
-     "price": 1.49,
-     "old_price": 1.99,
-     "note": "s Kaufland Card 1.29"
+     "name": "Energetický nápoj Monster rôzne druhy",
+     "qty": "0,5 l",
+     "price": 1.29,
+     "old_price": 1.65,
+     "note": "s Kaufland Card 1.09"
     },
     {
-     "name": "Uhorky mini",
-     "qty": "750 g balenie",
-     "price": 2.19,
+     "name": "Zrnková káva Mövenpick rôzne druhy",
+     "qty": "1 kg",
+     "price": 12.99,
+     "old_price": 19.99,
+     "note": "s Kaufland Card 12.39"
+    },
+    {
+     "name": "Citróny",
+     "qty": "1 kg",
+     "price": 1.79,
      "old_price": 2.99,
      "note": null
     },
     {
-     "name": "Cibuľka lahôdková",
-     "qty": "1 zväzok",
-     "price": 0.59,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Kivi",
-     "qty": "1 kg balenie",
-     "price": 2.29,
+     "name": "Černice",
+     "qty": "125 g balenie",
+     "price": 2.49,
      "old_price": 3.99,
      "note": null
     },
     {
-     "name": "Kaki",
-     "qty": "2 kusy v balení",
-     "price": 1.79,
+     "name": "Mandarínky",
+     "qty": "1 kg balenie",
+     "price": 1.49,
      "old_price": 2.49,
      "note": null
     },
     {
-     "name": "Cesnak biely",
-     "qty": "100 g balenie",
-     "price": 0.89,
-     "old_price": 1.25,
+     "name": "Jablko Evelina",
+     "qty": "1 kg",
+     "price": 1.69,
+     "old_price": 2.49,
      "note": null
     },
     {
      "name": "Šalát ľadový",
      "qty": "1 kus",
+     "price": 0.99,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Zemiaky konzumné žlté",
+     "qty": "2 kg balenie",
      "price": 1.49,
-     "old_price": 1.99,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Uhorka šalátová",
+     "qty": "1 kus",
+     "price": 0.69,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Pomaranče",
+     "qty": "1 kg",
+     "price": 1.19,
+     "old_price": 2.19,
+     "note": null
+    },
+    {
+     "name": "Pistácie pražené solené",
+     "qty": "400 g balenie",
+     "price": 5.59,
+     "old_price": 6.99,
+     "note": null
+    },
+    {
+     "name": "Kapusta kvasená",
+     "qty": "1 kg balenie",
+     "price": 0.99,
+     "old_price": 1.29,
+     "note": "s Kaufland Card 0.89"
+    },
+    {
+     "name": "Reďkvičky",
+     "qty": "1 zväzok",
+     "price": 0.49,
+     "old_price": 0.89,
+     "note": null
+    },
+    {
+     "name": "Kapusta biela",
+     "qty": "1 kg",
+     "price": 0.49,
+     "old_price": 0.89,
+     "note": null
+    },
+    {
+     "name": "Paprika biela",
+     "qty": "1 kg",
+     "price": 2.59,
+     "old_price": 3.69,
+     "note": null
+    },
+    {
+     "name": "Mango zrelé",
+     "qty": "1 kus",
+     "price": 1.89,
+     "old_price": 2.79,
+     "note": null
+    },
+    {
+     "name": "Slivky sušené prémium",
+     "qty": "500 g balenie",
+     "price": 3.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Limetky",
+     "qty": "1 kus",
+     "price": 0.35,
+     "old_price": 0.59,
      "note": null
     },
     {
      "name": "Cibuľa červená",
      "qty": "500 g balenie",
+     "price": 0.59,
+     "old_price": 0.79,
+     "note": "s Kaufland Card 0.49"
+    },
+    {
+     "name": "Sladké zemiaky",
+     "qty": "1 kg",
      "price": 1.49,
-     "old_price": 1.99,
+     "old_price": 2.99,
      "note": null
     },
     {
-     "name": "Paprika špicatá sladká",
-     "qty": "180 g balenie",
-     "price": 1.99,
-     "old_price": 2.59,
-     "note": null
-    },
-    {
-     "name": "Bageta s cesnakovým maslom",
-     "qty": "155 g",
-     "price": 0.55,
-     "old_price": 0.7,
-     "note": null
-    },
-    {
-     "name": "Borek syr alebo syr - špenát",
-     "qty": "90 g",
-     "price": 0.39,
-     "old_price": 0.59,
-     "note": null
-    },
-    {
-     "name": "Babičkin kváskový bochník",
-     "qty": "405 g",
-     "price": 1.29,
-     "old_price": 1.79,
-     "note": null
-    },
-    {
-     "name": "Ciabatta",
-     "qty": "300 g",
-     "price": 0.69,
-     "old_price": 0.89,
-     "note": "pri kúpe 2 kusov cena za 1 kus 0.62"
-    },
-    {
-     "name": "Tyčinka so zelenými olivami",
-     "qty": "80 g",
-     "price": 0.44,
-     "old_price": 0.69,
-     "note": null
-    },
-    {
-     "name": "Ružový donut",
-     "qty": "54 g",
-     "price": 0.29,
-     "old_price": 0.36,
-     "note": null
-    },
-    {
-     "name": "Rožtek čokoládový alebo škoricový",
-     "qty": "75 g",
-     "price": 0.45,
-     "old_price": 0.59,
-     "note": null
-    },
-    {
-     "name": "Taštička s jahodovo-vanilkovou náplňou",
-     "qty": "82 g",
-     "price": 0.39,
-     "old_price": 0.52,
-     "note": null
-    },
-    {
-     "name": "Šiška s ovocnou náplňou",
-     "qty": "65 g",
-     "price": 0.25,
-     "old_price": 0.45,
-     "note": null
-    },
-    {
-     "name": "Šatôčka s tvarohovou náplňou",
-     "qty": "80 g",
-     "price": 0.39,
-     "old_price": 0.55,
-     "note": null
-    },
-    {
-     "name": "Mliečne žemle",
-     "qty": "350 g",
-     "price": 2.39,
-     "old_price": 3.39,
-     "note": "s Kaufland Card 2.29"
-    },
-    {
-     "name": "Zemiakový chlieb",
-     "qty": "480 g",
-     "price": 0.89,
-     "old_price": 0.99,
-     "note": "s Kaufland Card 0.82"
-    },
-    {
-     "name": "Toastový chlieb rôzne druhy",
-     "qty": "500 g",
-     "price": 0.95,
+     "name": "Cvikla",
+     "qty": "1 kg",
+     "price": 0.59,
      "old_price": 1.09,
      "note": null
     },
     {
-     "name": "Bábovka rôzne druhy",
+     "name": "Remeselná bageta",
+     "qty": "300 g",
+     "price": 0.79,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Kváskový chlieb pšeničný",
+     "qty": "505 g",
+     "price": 1.59,
+     "old_price": 2.15,
+     "note": null
+    },
+    {
+     "name": "Donut poliaty mliečnou čokoládou",
+     "qty": "55 g",
+     "price": 0.29,
+     "old_price": 0.39,
+     "note": null
+    },
+    {
+     "name": "Kaizerka",
+     "qty": "55 g",
+     "price": 0.08,
+     "old_price": 0.13,
+     "note": null
+    },
+    {
+     "name": "Viaczrnný chlieb",
+     "qty": "700 g",
+     "price": 1.49,
+     "old_price": 1.89,
+     "note": null
+    },
+    {
+     "name": "Taštička tvaroh - marhuľa",
+     "qty": "85 g",
+     "price": 0.45,
+     "old_price": 0.56,
+     "note": null
+    },
+    {
+     "name": "Pizza so šunkou a kukuricou",
+     "qty": "140 g",
+     "price": 1.49,
+     "old_price": 1.89,
+     "note": "kúpte 2 kusy a cena za 1 kus je 1.29 €"
+    },
+    {
+     "name": "Maslový croissant",
+     "qty": "57 g",
+     "price": 0.32,
+     "old_price": 0.39,
+     "note": null
+    },
+    {
+     "name": "Slatinský zemiakový chlieb",
+     "qty": "480 g",
+     "price": 1.29,
+     "old_price": 1.79,
+     "note": "s Kaufland Card 1.19"
+    },
+    {
+     "name": "Koláč rôzne druhy",
      "qty": "400 g",
+     "price": 2.29,
+     "old_price": 2.97,
+     "note": null
+    },
+    {
+     "name": "Vianočka s hrozienkami",
+     "qty": "600 g",
+     "price": 2.49,
+     "old_price": 3.79,
+     "note": "s Kaufland Card 2.29"
+    },
+    {
+     "name": "Toastový chlieb rôzne druhy",
+     "qty": "500 g",
+     "price": 0.99,
+     "old_price": 1.29,
+     "note": null
+    },
+    {
+     "name": "Šiška s náplňou s príchuťou vaječného likéru",
+     "qty": "80 g",
+     "price": 0.69,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Šiška s nugátovou náplňou",
+     "qty": "85 g",
+     "price": 0.69,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Pagáč oškvarkový alebo syrový",
+     "qty": "80 g",
+     "price": 0.39,
+     "old_price": 0.47,
+     "note": null
+    },
+    {
+     "name": "Mini šiška s nugátom",
+     "qty": "25 g",
+     "price": 0.31,
+     "old_price": 0.39,
+     "note": null
+    },
+    {
+     "name": "Tyčinka s vanilkovou príchuťou",
+     "qty": "95 g",
+     "price": 0.39,
+     "old_price": 0.49,
+     "note": null
+    },
+    {
+     "name": "Syrový rožok",
+     "qty": "95 g",
+     "price": 0.55,
+     "old_price": 0.69,
+     "note": null
+    },
+    {
+     "name": "Pizza donut šunka - kukurica",
+     "qty": "94 g",
+     "price": 0.69,
+     "old_price": 0.89,
+     "note": null
+    },
+    {
+     "name": "Croissant s párkom",
+     "qty": "95 g",
+     "price": 0.65,
+     "old_price": 0.79,
+     "note": null
+    },
+    {
+     "name": "Hovädzia nožina s kostou, plátky",
+     "qty": "1 kg",
+     "price": 9.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Bravčové karé bez kosti, v celku",
+     "qty": "1 kg",
+     "price": 3.29,
+     "old_price": 5.49,
+     "note": null
+    },
+    {
+     "name": "Údené stehno v marináde z prasiatka",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Hovädzia falošná sviečkovica z pleca, bez kosti",
+     "qty": "1 kg",
+     "price": 11.5,
+     "old_price": 12.9,
+     "note": null
+    },
+    {
+     "name": "Huspeninový balík",
+     "qty": "1 kg",
+     "price": 3.49,
+     "old_price": 4.59,
+     "note": null
+    },
+    {
+     "name": "Domáci údený bok bez účok",
+     "qty": "100 g",
+     "price": 0.89,
+     "old_price": 1.29,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Írske hovädzie stehno orech bez kosti",
+     "qty": "1 kg",
+     "price": 12.5,
+     "old_price": 14.9,
+     "note": "s Kaufland Card 11.90 pri nákupe nad 20 €"
+    },
+    {
+     "name": "Kuracie rezne prsné",
+     "qty": "1 kg",
+     "price": 4.69,
+     "old_price": 7.19,
+     "note": null
+    },
+    {
+     "name": "Kuracie zadné štvrťky",
+     "qty": "1 kg",
+     "price": 1.89,
+     "old_price": 3.39,
+     "note": null
+    },
+    {
+     "name": "Kurča bez drobov",
+     "qty": "1 kg",
+     "price": 2.15,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Losos atlantický s kožou",
+     "qty": "100 g",
      "price": 1.79,
      "old_price": 2.29,
      "note": null
     },
     {
-     "name": "Donut Speculatous so sušienkami",
-     "qty": "58 g",
-     "price": 0.39,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Pizza donut plnený",
-     "qty": "90 g",
-     "price": 1.09,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Kuracie horné alebo dolné stehná",
-     "qty": "1 kg",
-     "price": 2.39,
-     "old_price": 3.99,
-     "note": null
-    },
-    {
-     "name": "Kuracie rezne prsné",
-     "qty": "1 kg",
-     "price": 4.45,
-     "old_price": 6.49,
-     "note": null
-    },
-    {
-     "name": "Írska hovädzia nožina bez kosti",
-     "qty": "1 kg",
-     "price": 10.9,
-     "old_price": 11.9,
-     "note": null
-    },
-    {
-     "name": "Bravčový bôčik bez kosti, v celku",
-     "qty": "1 kg",
-     "price": 3.59,
-     "old_price": 5.99,
-     "note": "s Kaufland Card 3.29"
-    },
-    {
-     "name": "Kačacie prsia bez kosti, s kožou",
-     "qty": "100 g",
-     "price": 0.79,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Kačacie stehno s kosťou a kožou",
-     "qty": "100 g",
-     "price": 0.75,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Bravčová krkovička bez kosti v celku",
-     "qty": "1 kg",
-     "price": 3.99,
-     "old_price": 5.79,
-     "note": null
-    },
-    {
-     "name": "Mleté mäso zmes bravčového a hovädzieho mäsa",
-     "qty": "1 kg",
-     "price": 5.59,
-     "old_price": 7.99,
-     "note": null
-    },
-    {
-     "name": "Jahňacie stehno s kosťou",
-     "qty": "1 kg",
-     "price": 12.5,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Pravá údená panenka",
-     "qty": "100 g",
-     "price": 0.89,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Hovädzia polievková zmes",
-     "qty": "1 kg",
-     "price": 6.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Hovädzí krk bez kosti",
-     "qty": "1 kg",
-     "price": 11.9,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Slovenské farmárske horné a dolné stehná",
-     "qty": "1 kg",
-     "price": 2.69,
-     "old_price": 4.49,
-     "note": null
-    },
-    {
-     "name": "Bravčové kolienko zadné, s kosťou v celku",
-     "qty": "1 kg",
-     "price": 2.69,
-     "old_price": 3.89,
-     "note": null
-    },
-    {
-     "name": "Telacie plece falošná sviečková",
-     "qty": "1 kg",
-     "price": 14.5,
-     "old_price": 15.9,
-     "note": null
-    },
-    {
-     "name": "Kuracie pečienky",
-     "qty": "1 kg",
-     "price": 2.39,
-     "old_price": 3.19,
-     "note": null
-    },
-    {
-     "name": "Telacie stehno orech plátky",
+     "name": "Teľacie medailóniky zo stehna",
      "qty": "240 g",
      "price": 6.49,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Argentínsky Rib Eye Steak",
+     "name": "Údené bravčové rebierka z bôčika",
      "qty": "100 g",
-     "price": 3.19,
-     "old_price": null,
+     "price": 0.45,
+     "old_price": 0.69,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Kuracie rezne stehenné bez kosti a kože",
+     "qty": "1 kg",
+     "price": 4.59,
+     "old_price": 6.59,
      "note": null
     },
     {
-     "name": "Údený mäsitý špic",
-     "qty": "100 g",
-     "price": 0.49,
-     "old_price": 0.79,
+     "name": "Kuracia polievková zmes",
+     "qty": "1 kg",
+     "price": 1.29,
+     "old_price": 2.45,
      "note": null
     },
     {
-     "name": "Údené bravčové kosti z karé a krku",
-     "qty": "100 g",
-     "price": 0.15,
-     "old_price": 0.29,
+     "name": "Morčacie horné stehno",
+     "qty": "1 kg",
+     "price": 4.49,
+     "old_price": 7.19,
      "note": null
     },
     {
-     "name": "Bravčové rebierka sous vide",
+     "name": "Morčacie dolné stehno",
+     "qty": "1 kg",
+     "price": 3.09,
+     "old_price": 4.19,
+     "note": null
+    },
+    {
+     "name": "Morčacie prsia",
+     "qty": "1 kg",
+     "price": 7.49,
+     "old_price": 9.49,
+     "note": null
+    },
+    {
+     "name": "Syrová pikantná nátierka s cesnakom",
      "qty": "100 g",
      "price": 0.59,
      "old_price": 0.79,
-     "note": null
+     "note": "pultový predaj"
     },
     {
-     "name": "Hovädzie rebierka sous vide",
+     "name": "Sušené paradajky v bylinkovej marináde",
      "qty": "100 g",
-     "price": 1.89,
-     "old_price": null,
-     "note": "s Kaufland Card 1.39"
+     "price": 0.63,
+     "old_price": 0.78,
+     "note": "pultový predaj"
     },
     {
-     "name": "Bravčové koleno sous vide s kosťou",
+     "name": "Vajíčkový šalát",
      "qty": "100 g",
-     "price": 0.45,
-     "old_price": 0.59,
-     "note": null
+     "price": 0.79,
+     "old_price": 0.99,
+     "note": "s Kaufland Card 0.69, pultový predaj"
     },
     {
-     "name": "Trhané bravčové mäso sous vide",
-     "qty": "500 g",
-     "price": 3.99,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "Citróny BIO",
-     "qty": "500 g balenie",
-     "price": 1.29,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Kapor rybničný podkova s kožou",
+     "name": "Levmilk Niva Original 50 %",
      "qty": "100 g",
-     "price": 1.09,
-     "old_price": 1.59,
-     "note": null
+     "price": 1.05,
+     "old_price": 1.39,
+     "note": "pultový predaj"
     },
     {
-     "name": "Zmes korenín rôzne druhy",
-     "qty": "18 - 35 g",
-     "price": 0.39,
-     "old_price": 0.59,
-     "note": null
-    },
-    {
-     "name": "Pstruh dúhový filety s kožou",
-     "qty": "100 g",
-     "price": 1.79,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Sumec africký filety bez kože",
-     "qty": "100 g",
-     "price": 1.29,
-     "old_price": 1.59,
-     "note": null
-    },
-    {
-     "name": "Losos filety s kožou",
-     "qty": "8 x 125 g",
-     "price": 16.99,
-     "old_price": 24.99,
-     "note": null
-    },
-    {
-     "name": "Pangasius filety bez kože",
-     "qty": "100 g",
-     "price": 0.95,
-     "old_price": 1.19,
-     "note": null
-    },
-    {
-     "name": "Tuniak steak",
-     "qty": "100 g",
-     "price": 1.69,
-     "old_price": 2.29,
-     "note": null
-    },
-    {
-     "name": "Obrie krevety v cesnakovej omáčke",
-     "qty": "100 g",
-     "price": 2.29,
-     "old_price": 2.89,
-     "note": null
-    },
-    {
-     "name": "Halibut tmavý filety bez kože",
-     "qty": "100 g",
-     "price": 2.39,
-     "old_price": 2.89,
-     "note": null
-    },
-    {
-     "name": "Sebastes fileta s kožou",
-     "qty": "100 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Treska obyčajná filety bez kože",
-     "qty": "100 g",
-     "price": 2.69,
-     "old_price": 3.39,
-     "note": null
-    },
-    {
-     "name": "Čerešňové sladké papričky plnené zmesou so syrom",
-     "qty": "100 g",
-     "price": 1.19,
-     "old_price": 1.59,
-     "note": null
-    },
-    {
-     "name": "Vianočný kaprík 45 % neúdený",
-     "qty": "100 g",
-     "price": 1.19,
-     "old_price": 1.59,
-     "note": null
-    },
-    {
-     "name": "Vlašský šalát",
-     "qty": "100 g",
-     "price": 0.25,
-     "old_price": 0.35,
-     "note": null
-    },
-    {
-     "name": "Zemiakový šalát",
-     "qty": "100 g",
-     "price": 0.25,
-     "old_price": 0.33,
-     "note": null
-    },
-    {
-     "name": "Grana Padano 32 %",
-     "qty": "100 g",
-     "price": 1.69,
-     "old_price": 2.19,
-     "note": null
-    },
-    {
-     "name": "Cheddar 50 %",
-     "qty": "100 g",
-     "price": 0.85,
-     "old_price": 1.09,
-     "note": null
-    },
-    {
-     "name": "Madeta Salámový syr 44 % údený",
+     "name": "Madeta Cisársky syr 44 % údený",
      "qty": "100 g",
      "price": 0.89,
      "old_price": 1.19,
-     "note": null
+     "note": "pultový predaj"
     },
     {
-     "name": "Madeta Tylžský syr 45 %",
+     "name": "Eidam na vyprážanie 45 %",
+     "qty": "100 g",
+     "price": 0.79,
+     "old_price": 1.19,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Tekovský salámový syr 45 % údený alebo neúdený",
      "qty": "100 g",
      "price": 0.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Eidam 45 %",
-     "qty": "100 g",
-     "price": 0.69,
-     "old_price": 0.89,
-     "note": "s Kaufland Card 0.59"
-    },
-    {
-     "name": "Kozí syr s bylinkami 50 %",
-     "qty": "100 g",
-     "price": 2.39,
-     "old_price": null,
-     "note": "s Kaufland Card 1.89"
-    },
-    {
-     "name": "Zipser párky",
-     "qty": "100 g",
-     "price": 1.05,
-     "old_price": 1.79,
-     "note": null
-    },
-    {
-     "name": "Česká šunka výberová",
-     "qty": "100 g",
-     "price": 0.65,
      "old_price": 1.29,
-     "note": null
+     "note": "pultový predaj"
     },
     {
-     "name": "Karpatská saláma",
+     "name": "Madeta Blaťácke zlato 48 %",
+     "qty": "100 g",
+     "price": 0.89,
+     "old_price": 1.19,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Chilli syr 50 %",
+     "qty": "100 g",
+     "price": 1.69,
+     "old_price": null,
+     "note": "s Kaufland Card 1.29, pultový predaj"
+    },
+    {
+     "name": "Volovec klobása",
+     "qty": "100 g",
+     "price": 0.89,
+     "old_price": 1.19,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Bravčová krkovička údená",
+     "qty": "100 g",
+     "price": 0.89,
+     "old_price": 1.19,
+     "note": "s Kaufland Card 0.79, pultový predaj"
+    },
+    {
+     "name": "Zipser šunka špeciál",
+     "qty": "100 g",
+     "price": 1.39,
+     "old_price": 1.89,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Morčacia papriková klobása",
+     "qty": "100 g",
+     "price": 1.19,
+     "old_price": 1.59,
+     "note": "s Kaufland Card 1.09, pultový predaj"
+    },
+    {
+     "name": "Anglická slanina",
+     "qty": "100 g",
+     "price": 0.75,
+     "old_price": 0.99,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Bratislavské párky",
+     "qty": "100 g",
+     "price": 0.59,
+     "old_price": 0.79,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Lovecká saláma",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": 1.39,
+     "note": "pultový predaj"
+    },
+    {
+     "name": "Púchovský uherák",
      "qty": "100 g",
      "price": 1.29,
      "old_price": 1.69,
-     "note": null
+     "note": "s Kaufland Card 1.19, pultový predaj"
     },
     {
-     "name": "Tradičná domáca klobása",
+     "name": "Tuniak žltoplutvý filety",
      "qty": "100 g",
-     "price": 0.89,
-     "old_price": 1.19,
-     "note": null
+     "price": 3.19,
+     "old_price": 3.99,
+     "note": "pultový predaj"
     },
     {
-     "name": "Prešovský kabanos",
-     "qty": "100 g",
-     "price": 0.55,
-     "old_price": 0.69,
-     "note": null
-    },
-    {
-     "name": "Burgunda šunka",
-     "qty": "100 g",
+     "name": "Syrová nátierka rôzne druhy",
+     "qty": "130 g",
      "price": 0.99,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Nitran Premium",
-     "qty": "100 g",
-     "price": 0.92,
-     "old_price": 1.49,
-     "note": null
-    },
-    {
-     "name": "Schwarzwaldská alebo Sedliacka šunka",
-     "qty": "100 g",
-     "price": 1.39,
      "old_price": 1.79,
-     "note": "s Kaufland Card 1.29"
-    },
-    {
-     "name": "Javorické párky so syrom",
-     "qty": "100 g",
-     "price": 0.39,
-     "old_price": 0.49,
      "note": null
     },
     {
-     "name": "Chopok saláma",
-     "qty": "100 g",
-     "price": 0.99,
-     "old_price": 1.29,
+     "name": "Syrový našľahaný výrobok",
+     "qty": "150 g",
+     "price": 2.09,
+     "old_price": 3.19,
      "note": null
     },
     {
      "name": "Bryndza 48 %",
-     "qty": "250 g",
-     "price": 2.39,
-     "old_price": 3.39,
+     "qty": "110 g",
+     "price": 1.25,
+     "old_price": 1.65,
      "note": null
     },
     {
-     "name": "Gouda 48 % blok",
-     "qty": "250 g",
-     "price": 1.69,
-     "old_price": 2.09,
+     "name": "Syr švajčiarskeho typu 17 - 45 % rôzne druhy plátky",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": 1.39,
      "note": null
     },
     {
-     "name": "Čerstvý syr rôzne druhy",
-     "qty": "180 g",
+     "name": "Syrový výrobok s tvarohom rôzne druhy",
+     "qty": "150 g",
      "price": 1.49,
-     "old_price": 2.39,
-     "note": null
-    },
-    {
-     "name": "Syrové nite 35 %",
-     "qty": "500 g",
-     "price": 4.99,
-     "old_price": 6.99,
-     "note": null
-    },
-    {
-     "name": "Maslo 82 %",
-     "qty": "200 g",
-     "price": 0.89,
-     "old_price": 1.89,
-     "note": null
-    },
-    {
-     "name": "Eidam 30 % rôzne druhy",
-     "qty": "100 g",
-     "price": 0.69,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Eidam 45 %",
-     "qty": "290 g",
-     "price": 2.69,
-     "old_price": 3.79,
-     "note": null
-    },
-    {
-     "name": "Syrový plát 40 %",
-     "qty": "400 g",
-     "price": 3.99,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "Plesňový syr 55 % rôzne druhy",
-     "qty": "180 g",
-     "price": 2.79,
-     "old_price": 3.69,
-     "note": null
-    },
-    {
-     "name": "Majonelka alebo Tatárska omáčka",
-     "qty": "250 g",
-     "price": 1.29,
-     "old_price": 1.79,
-     "note": null
-    },
-    {
-     "name": "Sardelová pasta",
-     "qty": "60 g",
-     "price": 0.89,
-     "old_price": 1.18,
-     "note": "s Kaufland Card 0.79"
-    },
-    {
-     "name": "Rastlinný tuk",
-     "qty": "250 g",
-     "price": 0.95,
-     "old_price": 1.87,
-     "note": null
-    },
-    {
-     "name": "Smotanový syr",
-     "qty": "125 g",
-     "price": 2.19,
-     "old_price": 2.79,
-     "note": "s Kaufland Card 1.49"
-    },
-    {
-     "name": "Mascarpone rôzne druhy",
-     "qty": "230 - 250 g",
-     "price": 2.79,
-     "old_price": 3.99,
-     "note": null
-    },
-    {
-     "name": "Kváskový závin rôzne druhy",
-     "qty": "400 g",
-     "price": 3.09,
-     "old_price": 4.49,
-     "note": null
-    },
-    {
-     "name": "Vajcia M z podstielkového chovu",
-     "qty": "30 kusov",
-     "price": 4.99,
-     "old_price": 7.99,
-     "note": null
-    },
-    {
-     "name": "Tvaroh hrudkovitý",
-     "qty": "200 g",
-     "price": 0.69,
-     "old_price": 1.09,
-     "note": null
-    },
-    {
-     "name": "Kaviár rôzne druhy",
-     "qty": "50 g",
-     "price": 1.79,
-     "old_price": 2.57,
-     "note": null
-    },
-    {
-     "name": "Dezert rôzne druhy",
-     "qty": "75 g",
-     "price": 1.49,
-     "old_price": 2.09,
-     "note": null
-    },
-    {
-     "name": "Medovník rôzne druhy",
-     "qty": "850 - 900 g",
-     "price": 7.99,
-     "old_price": 12.99,
-     "note": null
-    },
-    {
-     "name": "Zemiakový šalát",
-     "qty": "500 g",
-     "price": 1.79,
-     "old_price": 2.29,
-     "note": "s Kaufland Card 1.69"
-    },
-    {
-     "name": "Saláma Paprikáš",
-     "qty": "100 g",
-     "price": 0.79,
-     "old_price": 0.99,
-     "note": null
-    },
-    {
-     "name": "Šunka rôzne druhy",
-     "qty": "100 g",
-     "price": 1.89,
-     "old_price": 2.69,
-     "note": null
-    },
-    {
-     "name": "Studená šunka",
-     "qty": "100 g",
-     "price": 1.09,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Pastrami s korenou",
-     "qty": "100 g",
+     "name": "Encián 45 %",
+     "qty": "110 g",
+     "price": 0.95,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Korbáčiky 35 %",
+     "qty": "80 g",
+     "price": 1.59,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Mozzarella 45 %",
+     "qty": "200 g",
+     "price": 0.59,
+     "old_price": 0.79,
+     "note": null
+    },
+    {
+     "name": "Tatárska omáčka alebo Majonéza",
+     "qty": "625 ml",
+     "price": 2.99,
+     "old_price": 5.49,
+     "note": null
+    },
+    {
+     "name": "K-GOLD EDITION Francúzsky Camembert 45 %",
+     "qty": "250 g",
+     "price": 2.29,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Smotanová nátierka",
+     "qty": "200 g",
+     "price": 0.99,
+     "old_price": 1.89,
+     "note": null
+    },
+    {
+     "name": "Oštiepok 36 % alebo Eidam 42 % rôzne druhy plátky",
+     "qty": "90 g",
+     "price": 1.19,
+     "old_price": 2.19,
+     "note": null
+    },
+    {
+     "name": "Tavený syr rôzne druhy",
+     "qty": "125 g",
+     "price": 0.99,
+     "old_price": 1.35,
+     "note": null
+    },
+    {
+     "name": "Sardelové očká",
+     "qty": "90 g",
      "price": 2.99,
      "old_price": 3.99,
+     "note": "s Kaufland Card 2.79"
+    },
+    {
+     "name": "Vajcia M/L",
+     "qty": "10 kusov",
+     "price": 1.99,
+     "old_price": 2.79,
      "note": null
     },
     {
-     "name": "Škótsky losos údený studeným dymom",
+     "name": "K-GOLD EDITION Grana Padano 32 % strúhaný",
+     "qty": "150 g",
+     "price": 2.49,
+     "old_price": 3.19,
+     "note": null
+    },
+    {
+     "name": "Gouda 48 % plátky",
      "qty": "300 g",
-     "price": 7.69,
-     "old_price": 9.99,
+     "price": 1.89,
+     "old_price": 2.49,
      "note": null
     },
     {
-     "name": "Baťovské údené karé",
+     "name": "Tvaroh",
+     "qty": "250 g",
+     "price": 1.89,
+     "old_price": 2.39,
+     "note": "s Kaufland Card 1.29"
+    },
+    {
+     "name": "Obložený chlebíček",
+     "qty": "2 x 100 g",
+     "price": 2.39,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Obložený chlebíček",
+     "qty": "5 x 75 g",
+     "price": 5.29,
+     "old_price": 6.69,
+     "note": null
+    },
+    {
+     "name": "Tuková nátierka rôzne druhy",
+     "qty": "400 g",
+     "price": 2.19,
+     "old_price": 4.39,
+     "note": null
+    },
+    {
+     "name": "Šalát rôzne druhy",
+     "qty": "500 g",
+     "price": 1.39,
+     "old_price": 2.09,
+     "note": null
+    },
+    {
+     "name": "Údené bravčové koleno",
+     "qty": "100 g",
+     "price": 0.35,
+     "old_price": 0.59,
+     "note": null
+    },
+    {
+     "name": "Sedliacka krkovička",
+     "qty": "100 g",
+     "price": 0.75,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Údený bravčový bok bez kosti",
      "qty": "100 g",
      "price": 0.59,
      "old_price": 0.79,
      "note": null
     },
     {
-     "name": "Kačacia pečeň",
-     "qty": "500 g",
-     "price": 6.69,
-     "old_price": 8.99,
-     "note": "s Kaufland Card 6.29"
-    },
-    {
-     "name": "Hoki filety s kožou",
-     "qty": "500 g",
-     "price": 6.29,
-     "old_price": 8.99,
-     "note": null
-    },
-    {
-     "name": "Porciované filety",
+     "name": "Gombasecká klobása",
      "qty": "800 g",
-     "price": 5.19,
-     "old_price": 6.49,
-     "note": null
-    },
-    {
-     "name": "Šošovica",
-     "qty": "500 g",
-     "price": 1.19,
-     "old_price": 1.78,
-     "note": null
-    },
-    {
-     "name": "Vanilínový cukor",
-     "qty": "5 x 20 g",
-     "price": 0.55,
+     "price": 5.49,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Chren",
-     "qty": "200 g",
-     "price": 0.99,
-     "old_price": 1.35,
-     "note": "s Kaufland Card 0.89"
+     "name": "Tortilly kukuričné",
+     "qty": "320 - 370 g",
+     "price": 1.09,
+     "old_price": 1.39,
+     "note": "s Kaufland Card 0.99"
     },
     {
-     "name": "Mak mletý",
-     "qty": "200 g",
-     "price": 0.99,
-     "old_price": 1.49,
-     "note": "s Kaufland Card 0.89"
-    },
-    {
-     "name": "Semolinové cestoviny bezvaječné rôzne druhy",
-     "qty": "500 g",
-     "price": 1.19,
-     "old_price": 1.79,
-     "note": null
-    },
-    {
-     "name": "Francúzska horčica rôzne druhy",
-     "qty": "430 g",
-     "price": 2.49,
-     "old_price": 3.59,
-     "note": null
-    },
-    {
-     "name": "Olivy rôzne druhy",
-     "qty": "300 g",
-     "price": 1.59,
-     "old_price": 2.49,
-     "note": null
-    },
-    {
-     "name": "Cestoviny 8-vaječné rôzne druhy",
-     "qty": "250 g",
-     "price": 0.99,
-     "old_price": 1.69,
-     "note": null
-    },
-    {
-     "name": "Pšeničná múka rôzne druhy",
+     "name": "Kuracie stripsy",
      "qty": "1 kg",
-     "price": 0.45,
+     "price": 7.99,
+     "old_price": 9.99,
+     "note": null
+    },
+    {
+     "name": "Pizza rôzne druhy",
+     "qty": "335 - 425 g",
+     "price": 2.29,
+     "old_price": 3.49,
+     "note": "s Kaufland Card 2.09"
+    },
+    {
+     "name": "Schwarzwaldská šunka",
+     "qty": "200 g",
+     "price": 2.29,
+     "old_price": 2.69,
+     "note": null
+    },
+    {
+     "name": "Mix údenín",
+     "qty": "150 g",
+     "price": 4.49,
+     "old_price": 6.69,
+     "note": null
+    },
+    {
+     "name": "Staročeský medovník",
+     "qty": "1350 g",
+     "price": 10.99,
+     "old_price": 14.46,
+     "note": "s Kaufland Card 9.99"
+    },
+    {
+     "name": "Nátierka rôzne druhy",
+     "qty": "100 g",
+     "price": 0.69,
      "old_price": 0.85,
      "note": null
     },
     {
      "name": "Tuniak rôzne druhy",
-     "qty": "4 x 65 g",
-     "price": 3.79,
-     "old_price": 7.69,
-     "note": "3+1"
-    },
-    {
-     "name": "Olivový olej extra panenský",
-     "qty": "500 ml",
-     "price": 4.99,
-     "old_price": 9.99,
-     "note": null
-    },
-    {
-     "name": "Slnečnicový olej",
-     "qty": "5 l",
-     "price": 8.99,
-     "old_price": 15.99,
-     "note": null
-    },
-    {
-     "name": "Mrkva s hráškom",
-     "qty": "330 g",
-     "price": 1.09,
-     "old_price": 1.68,
-     "note": null
-    },
-    {
-     "name": "Oblátky rôzne druhy",
-     "qty": "50 g",
-     "price": 0.49,
-     "old_price": 0.59,
-     "note": null
-    },
-    {
-     "name": "Čokoláda na varenie alebo Čokoládová poleva",
-     "qty": "90 g",
-     "price": 0.99,
-     "old_price": 1.11,
-     "note": null
-    },
-    {
-     "name": "Tortové oblátky neplnené",
-     "qty": "150 g",
-     "price": 0.89,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Holandské kakao",
-     "qty": "100 g",
+     "qty": "170 g",
      "price": 1.79,
-     "old_price": 1.99,
+     "old_price": 2.69,
      "note": null
     },
     {
-     "name": "Zemiakové lupienky",
-     "qty": "180 g",
-     "price": 1.49,
-     "old_price": 2.25,
+     "name": "Olivy rôzne druhy",
+     "qty": "330 g",
+     "price": 0.89,
+     "old_price": 1.19,
      "note": null
     },
     {
-     "name": "Kešu orechy",
-     "qty": "200 g",
-     "price": 2.49,
-     "old_price": 2.89,
+     "name": "Uhorky",
+     "qty": "670 g",
+     "price": 1.19,
+     "old_price": 2.19,
      "note": null
     },
     {
-     "name": "Lekvár",
-     "qty": "440 g",
+     "name": "Zlatá kukurica",
+     "qty": "170 g",
+     "price": 0.85,
+     "old_price": 1.18,
+     "note": null
+    },
+    {
+     "name": "Sardinky rôzne druhy",
+     "qty": "125 g",
+     "price": 0.99,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Tuniakový šalát rôzne druhy",
+     "qty": "160 g",
      "price": 1.99,
-     "old_price": null,
-     "note": null
+     "old_price": 3.29,
+     "note": "s Kaufland Card 1.49"
     },
     {
-     "name": "Kvetový med",
-     "qty": "900 g",
-     "price": 2.99,
-     "old_price": 4.39,
-     "note": null
-    },
-    {
-     "name": "Zrnková káva rôzne druhy",
-     "qty": "1 kg",
-     "price": 11.99,
-     "old_price": 17.99,
-     "note": null
-    },
-    {
-     "name": "Vaječný likér 17 % alk.",
-     "qty": "0,5 l",
-     "price": 3.19,
-     "old_price": 4.09,
-     "note": null
-    },
-    {
-     "name": "Likér 15,7 % alk.",
-     "qty": "0,5 l",
-     "price": 13.99,
-     "old_price": 19.99,
-     "note": null
-    },
-    {
-     "name": "Svetlé pivo 10 %",
-     "qty": "0,5 l",
-     "price": 0.55,
-     "old_price": 0.69,
-     "note": null
-    },
-    {
-     "name": "Víno rôzne druhy",
-     "qty": "0,75 l",
-     "price": 3.19,
-     "old_price": 3.99,
-     "note": null
-    },
-    {
-     "name": "Šťava 100 % rôzne druhy",
-     "qty": "1 l",
+     "name": "Cestoviny rôzne druhy",
+     "qty": "500 g",
      "price": 1.29,
      "old_price": 1.99,
      "note": null
     },
     {
-     "name": "Liehovina 38 % alk.",
-     "qty": "0,5 l",
-     "price": 6.99,
+     "name": "Zmes kešu a brusníc",
+     "qty": "200 g",
+     "price": 1.89,
+     "old_price": 2.49,
+     "note": null
+    },
+    {
+     "name": "Francúzska horčica",
+     "qty": "180 g",
+     "price": 0.99,
+     "old_price": 1.48,
+     "note": null
+    },
+    {
+     "name": "Drvené paradajky",
+     "qty": "680 g",
+     "price": 2.19,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Kečup",
+     "qty": "860 g",
+     "price": 2.59,
+     "old_price": 3.95,
+     "note": null
+    },
+    {
+     "name": "Oblátky rôzne druhy",
+     "qty": "55 g",
+     "price": 0.69,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Pečené praclíky rôzne druhy",
+     "qty": "160 - 180 g",
+     "price": 1.29,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Krekery Slovakia Maxi Mix",
+     "qty": "100 g",
+     "price": 1.85,
      "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Zemiakové lupienky rôzne druhy",
+     "qty": "120 g",
+     "price": 1.49,
+     "old_price": 2.39,
+     "note": "s Kaufland Card 1.29"
+    },
+    {
+     "name": "Pražené arašidy rôzne druhy",
+     "qty": "400 g",
+     "price": 2.79,
+     "old_price": 4.19,
+     "note": null
+    },
+    {
+     "name": "Maslové tyčinky rôzne druhy",
+     "qty": "150 g",
+     "price": 1.49,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Krekery TUC rôzne druhy",
+     "qty": "100 g",
+     "price": 0.99,
+     "old_price": 1.39,
+     "note": "s Kaufland Card 0.59"
+    },
+    {
+     "name": "Biele lupienky solené",
+     "qty": "100 g",
+     "price": 1.09,
+     "old_price": 1.69,
+     "note": null
+    },
+    {
+     "name": "Pramenitá voda rôzne druhy",
+     "qty": "1,5 l",
+     "price": 0.39,
+     "old_price": 0.69,
+     "note": null
+    },
+    {
+     "name": "Limonáda Kinley rôzne druhy",
+     "qty": "1,5 l",
+     "price": 1.79,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Limonáda Coca-Cola / Fanta / Sprite",
+     "qty": "1,5 l",
+     "price": 1.39,
+     "old_price": 1.85,
+     "note": null
+    },
+    {
+     "name": "Instantná káva rôzne druhy Tchibo Gold",
+     "qty": "2 x 180 - 200 g",
+     "price": 10.99,
+     "old_price": 14.99,
+     "note": null
+    },
+    {
+     "name": "Nealkoholický radler rôzne druhy",
+     "qty": "0,5 l",
+     "price": 0.59,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Vodka rôzne druhy Absolut",
+     "qty": "0,7 l",
+     "price": 11.99,
+     "old_price": 13.99,
+     "note": null
+    },
+    {
+     "name": "Borovička rôzne druhy",
+     "qty": "0,7 l",
+     "price": 7.49,
+     "old_price": 10.99,
+     "note": null
+    },
+    {
+     "name": "Bylinný likér rôzne druhy Jägermeister",
+     "qty": "1 l",
+     "price": 16.99,
+     "old_price": 24.99,
+     "note": "s Kaufland Card 14.99"
+    },
+    {
+     "name": "Ovocné víno rôzne druhy",
+     "qty": "0,75 l",
+     "price": 2.99,
+     "old_price": 4.39,
      "note": null
     },
     {
      "name": "Gin rôzne druhy",
      "qty": "0,7 l",
-     "price": 12.99,
-     "old_price": null,
+     "price": 9.99,
+     "old_price": 12.99,
+     "note": "s Kaufland Card 8.99"
+    },
+    {
+     "name": "Svetlé pivo Pilsner Urquell 4,4 %",
+     "qty": "6 x 0,33 l",
+     "price": 7.49,
+     "old_price": 10.99,
+     "note": "s Kaufland Card 6.99, s pohárom"
+    },
+    {
+     "name": "Svetlé pivo 10 % Staropramen",
+     "qty": "0,5 l",
+     "price": 0.42,
+     "old_price": 0.79,
      "note": null
     },
     {
-     "name": "Minerálna voda rôzne druhy",
-     "qty": "1,5 l",
-     "price": 0.45,
-     "old_price": 0.59,
-     "note": "s Kaufland Card 0.39"
+     "name": "Svetlé pivo 10 % Gambrinus",
+     "qty": "0,5 l",
+     "price": 0.55,
+     "old_price": 0.85,
+     "note": null
     },
     {
-     "name": "Liehovina 38 % alk.",
-     "qty": "1 l",
-     "price": 9.49,
+     "name": "Bylinný likér Becherovka 38 %",
+     "qty": "0,7 l",
+     "price": 8.79,
      "old_price": 12.99,
      "note": null
     },
     {
-     "name": "Šumivé víno rôzne druhy alebo Šumivý nealkoholický nápoj",
+     "name": "Šumivé víno alebo nealkoholický nápoj Hubert De Luxe",
      "qty": "0,75 l",
      "price": 4.39,
      "old_price": 7.49,
      "note": null
     },
     {
-     "name": "Nealkoholický radler s pridaným cukrom rôzne druhy",
-     "qty": "0,5 l",
-     "price": 0.69,
-     "old_price": 0.99,
+     "name": "Šumivé víno alebo nealkoholický nápoj Hubert Club",
+     "qty": "0,75 l",
+     "price": 3.89,
+     "old_price": 5.59,
      "note": null
     },
     {
-     "name": "Svetlý ležiak 12 %",
-     "qty": "8 x 0,5 l",
-     "price": 4.99,
-     "old_price": 7.89,
+     "name": "Detský šumivý nealkoholický nápoj Robby Bubble",
+     "qty": "0,75 l",
+     "price": 2.39,
+     "old_price": 2.99,
+     "note": "s Kaufland Card 2.19"
+    },
+    {
+     "name": "Šumivé víno rôzne druhy Hubert",
+     "qty": "0,75 l",
+     "price": 4.69,
+     "old_price": 6.69,
      "note": null
     },
     {
-     "name": "Škótska whisky 40 % alk.",
-     "qty": "0,7 l",
-     "price": 14.99,
-     "old_price": 22.99,
-     "note": "a 2x pohár"
-    },
-    {
-     "name": "Staročeský medovník",
-     "qty": "1750 g",
-     "price": 11.99,
-     "old_price": null,
+     "name": "Šumivé víno Hubert Original",
+     "qty": "0,75 l",
+     "price": 5.99,
+     "old_price": 8.99,
      "note": null
     },
     {
-     "name": "Medovníčky rôzne druhy",
-     "qty": "10 x 22 g",
-     "price": 3.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Strojová šunka",
-     "qty": "100 g",
-     "price": 0.69,
-     "old_price": 1.19,
-     "note": null
-    },
-    {
-     "name": "Šunka Retro",
-     "qty": "100 g",
-     "price": 0.61,
-     "old_price": 1.09,
-     "note": null
-    },
-    {
-     "name": "Pinsa so šunkou s kukuricou a syrom",
-     "qty": "140 g",
-     "price": 0.85,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Cesnakový uzol",
-     "qty": "100 g",
-     "price": 0.44,
-     "old_price": 0.79,
-     "note": null
-    },
-    {
-     "name": "Malokarpatská saláma",
-     "qty": "100 g",
-     "price": 0.59,
-     "old_price": 1.09,
-     "note": null
-    },
-    {
-     "name": "Tvaroh",
-     "qty": "250 g",
-     "price": 1.19,
-     "old_price": 1.95,
-     "note": null
-    },
-    {
-     "name": "Grécky jogurt rôzne druhy",
-     "qty": "320 g",
-     "price": 0.95,
-     "old_price": 1.59,
-     "note": null
-    },
-    {
-     "name": "Tavený syr rôzne druhy",
-     "qty": "140 g",
-     "price": 1.25,
-     "old_price": 2.09,
-     "note": null
-    },
-    {
-     "name": "Svetlý ležiak 12 %",
-     "qty": "0,5 l",
-     "price": 0.59,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Svetlý ležiak 10 %",
-     "qty": "0,5 l",
-     "price": 0.39,
-     "old_price": 0.69,
-     "note": null
-    },
-    {
-     "name": "Zemiakové lupienky rôzne druhy",
-     "qty": "60 g",
-     "price": 0.69,
-     "old_price": 1.39,
-     "note": null
-    },
-    {
-     "name": "Arašidové chrumky",
-     "qty": "100 g",
-     "price": 0.39,
-     "old_price": 0.49,
-     "note": null
-    },
-    {
-     "name": "Oblátky rôzne druhy",
-     "qty": "130 g",
-     "price": 0.8,
-     "old_price": 1.59,
-     "note": "1+1 cena za 1 kus pri kúpe 2 kusov"
-    },
-    {
-     "name": "Obaľované rybie filé rôzne druhy",
-     "qty": "400 g",
-     "price": 2.89,
-     "old_price": 3.79,
-     "note": null
-    },
-    {
-     "name": "Šťava 100 %",
-     "qty": "2 l",
-     "price": 1.89,
-     "old_price": 3.79,
-     "note": null
-    },
-    {
-     "name": "Cestoviny bezvaječné rôzne druhy",
-     "qty": "400 g",
-     "price": 0.55,
-     "old_price": 0.63,
-     "note": null
-    },
-    {
-     "name": "Broskyne",
-     "qty": "820 g",
-     "price": 1.59,
-     "old_price": 1.89,
-     "note": null
-    },
-    {
-     "name": "Prísada do jedál",
-     "qty": "75 g",
-     "price": 0.59,
-     "old_price": 0.99,
-     "note": null
-    },
-    {
-     "name": "Údené bravčové koleno zadné, bez kosti",
-     "qty": "100 g",
-     "price": 0.45,
-     "old_price": 0.69,
-     "note": null
-    },
-    {
-     "name": "Mangalica klobása",
-     "qty": "280 g",
-     "price": 3.79,
+     "name": "Šumivé víno Maschio",
+     "qty": "0,75 l",
+     "price": 3.49,
      "old_price": 4.99,
      "note": null
     },
     {
-     "name": "Tradične údená krkovička",
-     "qty": "100 g",
-     "price": 0.69,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Tradičná neúdená klobása",
-     "qty": "600 g",
-     "price": 4.5,
-     "old_price": 6.5,
-     "note": null
-    },
-    {
-     "name": "Koreniny rôzne druhy",
-     "qty": "20 - 100 g",
-     "price": 1.19,
-     "old_price": 1.49,
-     "note": null
-    },
-    {
-     "name": "Kváskový zemiakový chlieb",
-     "qty": "500 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Sušené slivky",
-     "qty": "500 g",
-     "price": 2.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Kvasená kapusta",
-     "qty": "700 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Kyslá smotana 14 %",
-     "qty": "375 g",
-     "price": 0.89,
-     "old_price": 1.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Sušené huby",
-     "qty": "20 g",
-     "price": 1.59,
-     "old_price": 2.39,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Rez mango - maracuja",
-     "qty": "350 g",
-     "price": 3.99,
-     "old_price": 5.69,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Rez citrón - čučoriedka",
-     "qty": "350 g",
-     "price": 4.29,
-     "old_price": 5.79,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Špice s tekutou náplňou",
-     "qty": "190 g",
-     "price": 2.69,
-     "old_price": 3.19,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Veterníky",
-     "qty": "190 g",
-     "price": 3.49,
-     "old_price": 4.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Jablkový koláč",
-     "qty": "500 g",
-     "price": 3.19,
-     "old_price": 4.09,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Čučoriedkový cheesecake",
-     "qty": "550 g",
-     "price": 4.59,
-     "old_price": 6.39,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Lieskový rez Macko",
-     "qty": "400 g",
-     "price": 4.29,
-     "old_price": 5.69,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Kokosové kocky",
-     "qty": "480 g",
-     "price": 3.79,
-     "old_price": 5.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Jaffa koláč",
-     "qty": "420 g",
-     "price": 4.69,
-     "old_price": 6.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Brownie so slaným karamelom",
-     "qty": "250 g",
-     "price": 2.59,
-     "old_price": 3.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Dobošový rez",
-     "qty": "380 g",
-     "price": 5.29,
-     "old_price": 6.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Punčový rez",
-     "qty": "500 g",
-     "price": 3.39,
-     "old_price": 4.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Mliečny dezert",
-     "qty": "4 x 100 g",
-     "price": 1.59,
-     "old_price": 2.59,
-     "note": null
-    },
-    {
-     "name": "Pudingový dezert rôzne druhy s hračkou",
-     "qty": "70 g",
-     "price": 0.99,
-     "old_price": 1.19,
-     "note": null
-    },
-    {
-     "name": "Tvaroh delaktózovaný",
-     "qty": "180 g",
-     "price": 0.99,
-     "old_price": 1.49,
-     "note": null
-    },
-    {
-     "name": "Jogurt rôzne druhy",
-     "qty": "130 g",
-     "price": 0.49,
-     "old_price": 0.89,
-     "note": null
-    },
-    {
-     "name": "Tvarohový krém rôzne druhy",
-     "qty": "130 g",
-     "price": 0.49,
-     "old_price": 0.75,
-     "note": null
-    },
-    {
-     "name": "Syr balkánskeho typu 45 %",
-     "qty": "200 g",
-     "price": 1.25,
-     "old_price": 1.59,
-     "note": null
-    },
-    {
-     "name": "Trvanlivá smotana do kávy",
-     "qty": "10 x 10 g",
-     "price": 0.59,
-     "old_price": 0.79,
-     "note": null
-    },
-    {
-     "name": "Dezert rôzne druhy",
-     "qty": "190 g",
-     "price": 0.89,
-     "old_price": 1.59,
-     "note": null
-    },
-    {
-     "name": "Mozzarella 47 %",
-     "qty": "220 g",
-     "price": 0.79,
-     "old_price": 1.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Smotanový jogurt rôzne druhy",
-     "qty": "145 g",
-     "price": 0.32,
-     "old_price": 0.59,
-     "note": null
-    },
-    {
-     "name": "Tatárska omáčka alebo Majonéza originál",
-     "qty": "405 ml",
-     "price": 1.89,
-     "old_price": 2.99,
-     "note": null
-    },
-    {
-     "name": "Jogurtový nápoj rôzne druhy",
-     "qty": "14 x 100 g",
-     "price": 4.99,
-     "old_price": 6.95,
-     "note": null
-    },
-    {
-     "name": "Bagety na dopečenie rôzne druhy",
-     "qty": "300 g",
-     "price": 0.75,
-     "old_price": 0.98,
-     "note": null
-    },
-    {
-     "name": "Španielska saláma Fuet",
-     "qty": "170 g",
-     "price": 1.99,
-     "old_price": 2.69,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Kváskový croissant rôzne druhy",
-     "qty": "6 x 50 g",
-     "price": 2.49,
-     "old_price": 3.59,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Francúzska nátierka rôzne druhy",
-     "qty": "300 g",
-     "price": 0.99,
-     "old_price": 1.29,
-     "note": null
-    },
-    {
-     "name": "Pizza rôzne druhy",
-     "qty": "320 - 360 g",
-     "price": 1.79,
-     "old_price": 3.59,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Treska",
-     "qty": "140 g",
-     "price": 0.75,
-     "old_price": 0.99,
-     "note": null
-    },
-    {
-     "name": "Slovenská šunka",
-     "qty": "500 g",
-     "price": 3.99,
-     "old_price": 4.89,
-     "note": null
-    },
-    {
-     "name": "Tofu rôzne druhy",
-     "qty": "180 g",
-     "price": 0.99,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Spišské párky",
-     "qty": "500 g",
-     "price": 3.49,
-     "old_price": 4.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Tvarohový dezert rôzne druhy",
-     "qty": "90 g",
-     "price": 0.44,
-     "old_price": 0.59,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Grilážky",
-     "qty": "250 g",
-     "price": 2.49,
-     "old_price": 3.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Sardelové očká s kaparami",
-     "qty": "50 g",
-     "price": 1.79,
-     "old_price": 2.37,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Trvanlivá smotana na varenie 10 % delaktózovaná",
-     "qty": "200 ml",
-     "price": 0.79,
-     "old_price": 0.95,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Gaštanové pyré",
-     "qty": "250 g",
-     "price": 1.55,
-     "old_price": 2.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Parížsky šalát",
-     "qty": "400 g",
-     "price": 1.49,
-     "old_price": 1.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Tuková nátierka rôzne druhy",
-     "qty": "450 g",
-     "price": 1.55,
-     "old_price": 2.07,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Viedenské párky",
-     "qty": "1 kg",
-     "price": 5.79,
-     "old_price": 7.79,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Zemiakové hranolčeky",
-     "qty": "750 g",
-     "price": 2.09,
-     "old_price": 2.79,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Sójová tyčinka v čokoláde rôzne druhy",
-     "qty": "40 g",
-     "price": 0.59,
-     "old_price": 0.82,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Karamelky rôzne druhy",
-     "qty": "80 - 90 g",
-     "price": 0.99,
-     "old_price": 1.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Krémový prášok na prípravu krémov a plniek",
-     "qty": "40 g",
-     "price": 0.29,
-     "old_price": 0.39,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Cukríky rôzne druhy",
-     "qty": "80 - 90 g",
-     "price": 0.99,
-     "old_price": 1.35,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Pohánkové lupienky",
-     "qty": "375 g",
-     "price": 2.49,
-     "old_price": 3.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Sušienky plnené krémom rôzne druhy",
-     "qty": "170 - 176 g",
-     "price": 1.89,
-     "old_price": 2.55,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Hrozienka",
-     "qty": "200 g",
-     "price": 0.89,
-     "old_price": 1.19,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Kečup rôzne druhy",
-     "qty": "530 g",
-     "price": 2.79,
-     "old_price": 3.76,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Práškový cukor",
-     "qty": "1 kg",
-     "price": 1.09,
-     "old_price": 1.29,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Zrnková káva rôzne druhy",
-     "qty": "1 kg",
-     "price": 17.99,
-     "old_price": 23.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Gorgonzola 48 % rôzne druhy",
-     "qty": "200 g",
-     "price": 2.39,
-     "old_price": 2.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Sušená údená šunka",
-     "qty": "100 g",
-     "price": 2.19,
-     "old_price": 2.77,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Saláma Spianata",
-     "qty": "100 g",
-     "price": 1.49,
-     "old_price": 1.89,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Parmigiano Reggiano 32 %",
-     "qty": "200 g",
-     "price": 5.59,
-     "old_price": 6.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Olivy",
-     "qty": "300 g",
-     "price": 3.49,
-     "old_price": 4.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Cestoviny 5-vaječné",
-     "qty": "500 g",
-     "price": 1.89,
-     "old_price": 2.39,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Šťava 100 %",
-     "qty": "1 l",
-     "price": 1.39,
-     "old_price": 1.79,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Olivový olej",
-     "qty": "500 ml",
-     "price": 5.19,
-     "old_price": 7.99,
-     "note": null
-    },
-    {
-     "name": "Trstinový cukor rôzne druhy",
-     "qty": "500 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Sledové filety rôzne druhy",
-     "qty": "200 g",
-     "price": 1.09,
-     "old_price": 1.38,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Džem",
-     "qty": "250 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Dezert",
-     "qty": "250 g",
-     "price": 2.99,
-     "old_price": 3.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Mozartove gule ***",
-     "qty": "200 g",
-     "price": 2.79,
-     "old_price": 3.59,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Dezert *** s alkoholom",
-     "qty": "150 g",
-     "price": 2.39,
-     "old_price": 2.99,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Ochutené datle rôzne druhy",
-     "qty": "100 g",
-     "price": 2.19,
-     "old_price": 2.99,
-     "note": null
-    },
-    {
-     "name": "Kypriaci prášok",
-     "qty": "5 x 12 g",
-     "price": 0.45,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Instantná polievka rôzne druhy",
-     "qty": "38 - 71 g",
-     "price": 0.45,
-     "old_price": 0.58,
-     "note": null
-    },
-    {
-     "name": "Instantná polievka rôzne druhy",
-     "qty": "60 g",
-     "price": 0.25,
-     "old_price": 0.35,
-     "note": null
-    },
-    {
-     "name": "Nátierka rôzne druhy",
-     "qty": "48 g",
-     "price": 0.39,
-     "old_price": null,
-     "note": "pri kúpe 2 kusov (1+1)"
-    },
-    {
-     "name": "Kukurica",
-     "qty": "3 x 150 g",
-     "price": 1.29,
-     "old_price": 1.58,
-     "note": null
-    },
-    {
-     "name": "Fazuľa",
-     "qty": "500 g",
-     "price": 0.89,
-     "old_price": 1.25,
-     "note": null
-    },
-    {
-     "name": "Marhuľový kompót so škoricou",
-     "qty": "580 g",
-     "price": 1.79,
-     "old_price": 2.69,
-     "note": null
-    },
-    {
-     "name": "Jahody",
-     "qty": "400 g",
-     "price": 1.29,
-     "old_price": 1.75,
-     "note": null
-    },
-    {
-     "name": "Brusnice",
-     "qty": "200 g",
-     "price": 1.79,
-     "old_price": null,
-     "note": null
-    },
-    {
-     "name": "Cestoviny 2-vaječné rôzne druhy",
-     "qty": "400 g",
-     "price": 0.89,
-     "old_price": 1.25,
-     "note": null
-    },
-    {
-     "name": "Müsli rôzne druhy",
-     "qty": "500 g",
-     "price": 3.79,
-     "old_price": 5.69,
-     "note": null
-    },
-    {
-     "name": "Čokoládová tyčinka",
-     "qty": "35 g",
-     "price": 0.35,
-     "old_price": 0.49,
-     "note": null
-    },
-    {
-     "name": "Dražé žuvačky rôzne druhy",
-     "qty": "50 g",
-     "price": 1.99,
-     "old_price": 2.49,
-     "note": null
-    },
-    {
-     "name": "Želé cukrovinka rôzne druhy",
-     "qty": "80 g",
-     "price": 0.59,
-     "old_price": 1.19,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Krekery",
-     "qty": "100 g",
-     "price": 0.99,
-     "old_price": 1.39,
-     "note": null
-    },
-    {
-     "name": "Pralinky rôzne druhy",
-     "qty": "337 g",
-     "price": 8.99,
-     "old_price": 13.99,
-     "note": null
-    },
-    {
-     "name": "Sušienky rôzne druhy",
-     "qty": "140 - 150 g",
-     "price": 0.79,
-     "old_price": 0.99,
-     "note": null
-    },
-    {
-     "name": "Čokoláda rôzne druhy",
-     "qty": "85 - 100 g",
-     "price": 1.3,
-     "old_price": null,
-     "note": "pri kúpe 3 kusov (2+1)"
-    },
-    {
-     "name": "Čokoládové tyčinky *** rôzne druhy",
-     "qty": "350 - 368 g",
-     "price": 2.59,
-     "old_price": 3.49,
-     "note": null
-    },
-    {
-     "name": "Zemiakové lupienky",
-     "qty": "120 g",
-     "price": 1.59,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Instantná káva rôzne druhy",
-     "qty": "2 x 180 - 200 g",
-     "price": 12.99,
+     "name": "Šumivé víno Hubert",
+     "qty": "6 x 0,2 l",
+     "price": 11.99,
      "old_price": 17.99,
      "note": null
     },
     {
-     "name": "Mletá káva",
-     "qty": "500 g",
-     "price": 5.89,
-     "old_price": 6.59,
-     "note": null
-    },
-    {
-     "name": "Zrnková káva rôzne druhy",
-     "qty": "500 g",
-     "price": 9.99,
-     "old_price": 16.99,
-     "note": null
-    },
-    {
-     "name": "Dezert Gin&Whisky Club",
-     "qty": "200 g",
-     "price": 4.49,
-     "old_price": 5.99,
-     "note": null
-    },
-    {
-     "name": "Dezert rôzne druhy",
-     "qty": "125 - 130 g",
-     "price": 2.59,
-     "old_price": 3.49,
-     "note": null
-    },
-    {
-     "name": "Dezert Toffifee",
-     "qty": "400 g",
-     "price": 5.99,
-     "old_price": 8.19,
-     "note": null
-    },
-    {
-     "name": "Dezert After Eight",
-     "qty": "199 g",
-     "price": 5.99,
-     "old_price": 8.19,
-     "note": null
-    },
-    {
-     "name": "Dezert Milka NAPS Mix",
-     "qty": "138 g",
-     "price": 4.49,
-     "old_price": 5.99,
-     "note": null
-    },
-    {
-     "name": "Dezert Celebrations",
-     "qty": "173 g",
-     "price": 3.79,
-     "old_price": 4.99,
-     "note": null
-    },
-    {
-     "name": "Dezert Mendiants",
-     "qty": "100 g",
-     "price": 3.39,
-     "old_price": 4.49,
-     "note": null
-    },
-    {
-     "name": "Dezert Amoretta",
-     "qty": "106 g",
-     "price": 1.89,
-     "old_price": 2.49,
-     "note": null
-    },
-    {
-     "name": "Pralinky ***",
-     "qty": "148 g",
-     "price": 2.59,
-     "old_price": 3.49,
-     "note": null
-    },
-    {
-     "name": "Dezert Cherry",
-     "qty": "120 g",
-     "price": 2.99,
-     "old_price": 3.99,
-     "note": null
-    },
-    {
-     "name": "Pralinky rôzne druhy",
-     "qty": "145 - 150 g",
-     "price": 2.69,
-     "old_price": 3.59,
-     "note": null
-    },
-    {
-     "name": "Energetický nápoj rôzne druhy",
-     "qty": "0,25 l",
-     "price": 0.99,
-     "old_price": 1.55,
-     "note": null
-    },
-    {
-     "name": "Sýtený ochutený nápoj rôzne druhy",
-     "qty": "0,5 l",
-     "price": 0.99,
-     "old_price": 1.39,
-     "note": null
-    },
-    {
-     "name": "Energetický nápoj",
-     "qty": "0,5 l",
-     "price": 0.5,
-     "old_price": 0.99,
-     "note": "pri kúpe 2 kusov (1+1)"
-    },
-    {
-     "name": "Minerálna voda",
-     "qty": "1,25 l",
-     "price": 0.49,
-     "old_price": 0.75,
-     "note": null
-    },
-    {
-     "name": "Dojčenská voda",
-     "qty": "2 l",
-     "price": 0.44,
-     "old_price": 0.69,
-     "note": null
-    },
-    {
-     "name": "Limonáda Schweppes",
-     "qty": "1,5 l",
-     "price": 1.49,
-     "old_price": 1.99,
-     "note": null
-    },
-    {
-     "name": "Sirup s vitamínmi",
-     "qty": "0,7 l",
-     "price": 0.99,
-     "old_price": 1.09,
-     "note": null
-    },
-    {
-     "name": "Ľadový čaj rôzne druhy",
-     "qty": "1,5 l",
-     "price": 1.29,
-     "old_price": 1.75,
-     "note": null
-    },
-    {
-     "name": "Šťava 100 % rôzne druhy",
-     "qty": "0,8 l",
-     "price": 2.29,
-     "old_price": 3.29,
-     "note": null
-    },
-    {
-     "name": "Nealkoholický nápoj rôzne druhy",
-     "qty": "1,5 l",
-     "price": 0.69,
-     "old_price": 1.39,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Víno",
+     "name": "Šumivé víno rôzne druhy Hubert Grand",
      "qty": "0,75 l",
-     "price": 4.39,
-     "old_price": 4.99,
+     "price": 4.99,
+     "old_price": 6.99,
      "note": null
     },
     {
-     "name": "Limonáda rôzne druhy",
-     "qty": "4 x 2 l",
+     "name": "Nealkoholický sýtený nápoj",
+     "qty": "0,75 l",
+     "price": 6.29,
+     "old_price": 8.99,
+     "note": null
+    },
+    {
+     "name": "Šumivý dealkoholizovaný vinný nápoj",
+     "qty": "0,75 l",
+     "price": 4.89,
+     "old_price": 6.99,
+     "note": null
+    },
+    {
+     "name": "Šumivý dealkoholizovaný vinný nápoj Mionetto",
+     "qty": "0,75 l",
      "price": 5.99,
      "old_price": 8.99,
      "note": null
     },
     {
      "name": "Perlivé víno rôzne druhy",
-     "qty": "0,75 l",
-     "price": 2.09,
-     "old_price": 2.99,
-     "note": "s Kaufland Card XTRA"
+     "qty": "0,25 l",
+     "price": 1.69,
+     "old_price": 2.04,
+     "note": null
     },
     {
-     "name": "Svetlý ležiak 5 % alk.",
-     "qty": "0,5 l",
+     "name": "Perlivé víno alebo Sýtený nealkoholický nápoj",
+     "qty": "0,25 l",
+     "price": 1.39,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Šampanské Moët & Chandon",
+     "qty": "0,75 l",
+     "price": 39.99,
+     "old_price": 59.99,
+     "note": null
+    },
+    {
+     "name": "BIO Šumivé víno rôzne druhy",
+     "qty": "0,75 l",
+     "price": 9.99,
+     "old_price": 13.99,
+     "note": null
+    },
+    {
+     "name": "Miešaný alkoholický nápoj rôzne druhy",
+     "qty": "0,75 l",
+     "price": 3.29,
+     "old_price": 4.29,
+     "note": null
+    },
+    {
+     "name": "Miešaný alkoholický nápoj JP. CHENET 24 CARAT GOLD",
+     "qty": "0,75 l",
+     "price": 15.99,
+     "old_price": 22.99,
+     "note": null
+    },
+    {
+     "name": "Perlivé víno Villa Italia Frizzante",
+     "qty": "0,75 l",
+     "price": 3.19,
+     "old_price": 4.49,
+     "note": null
+    },
+    {
+     "name": "Šumivé víno Mucha Seket",
+     "qty": "0,75 l",
+     "price": 5.59,
+     "old_price": 8.09,
+     "note": null
+    },
+    {
+     "name": "Nátierka Česneková Gastro",
+     "qty": "120 g",
+     "price": 0.69,
+     "old_price": 0.95,
+     "note": null
+    },
+    {
+     "name": "Kuracia šunka",
+     "qty": "200 g",
+     "price": 2.39,
+     "old_price": 2.85,
+     "note": null
+    },
+    {
+     "name": "K-GOLD EDITION Antipasti",
+     "qty": "150 g",
+     "price": 1.99,
+     "old_price": 2.49,
+     "note": null
+    },
+    {
+     "name": "K-GOLD EDITION Prosciutto Italiano",
+     "qty": "100 g",
+     "price": 2.09,
+     "old_price": 2.69,
+     "note": null
+    },
+    {
+     "name": "Cesto na pizzu",
+     "qty": "550 g",
+     "price": 1.19,
+     "old_price": 1.59,
+     "note": null
+    },
+    {
+     "name": "Kladnianske karé",
+     "qty": "100 g",
+     "price": 0.79,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "K-GOLD EDITION Hovädzie carpaccio s parmezánom a olivovým olejom",
+     "qty": "110 g",
+     "price": 4.49,
+     "old_price": 5.99,
+     "note": null
+    },
+    {
+     "name": "Lístkové cesto",
+     "qty": "300 g",
+     "price": 1.29,
+     "old_price": 1.69,
+     "note": null
+    },
+    {
+     "name": "Jemná saláma",
+     "qty": "150 g",
+     "price": 1.89,
+     "old_price": 2.49,
+     "note": "s Kaufland Card 1.69"
+    },
+    {
+     "name": "Chopok saláma",
+     "qty": "500 g",
+     "price": 4.99,
+     "old_price": 6.93,
+     "note": null
+    },
+    {
+     "name": "Nitran saláma",
+     "qty": "300 g",
+     "price": 2.49,
+     "old_price": 3.29,
+     "note": null
+    },
+    {
+     "name": "Chrumky rôzne druhy Herr's",
+     "qty": "113 g",
+     "price": 2.49,
+     "old_price": 3.29,
+     "note": null
+    },
+    {
+     "name": "Kukuričné klásky",
+     "qty": "340 g",
+     "price": 1.19,
+     "old_price": 1.45,
+     "note": null
+    },
+    {
+     "name": "Popcorn rôzne druhy",
+     "qty": "80 g",
      "price": 0.79,
      "old_price": 1.09,
      "note": null
     },
     {
-     "name": "Svetlé pivo 10 %",
-     "qty": "0,5 l + 0,05 l navyše",
-     "price": 0.49,
-     "old_price": 0.79,
+     "name": "Ovocný nápoj rôzne druhy Relax",
+     "qty": "1 l",
+     "price": 1.39,
+     "old_price": 1.99,
      "note": null
     },
     {
-     "name": "Liehovina 37,5 % alk.",
+     "name": "Zmes slaného pečiva",
+     "qty": "420 g",
+     "price": 2.49,
+     "old_price": 3.49,
+     "note": null
+    },
+    {
+     "name": "Štipľavé feferóny",
+     "qty": "300 g",
+     "price": 1.69,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Instantný nápoj rôzne druhy Cedevita",
+     "qty": "455 g",
+     "price": 4.19,
+     "old_price": 5.99,
+     "note": null
+    },
+    {
+     "name": "Miešaný alkoholický nápoj rôzne druhy",
+     "qty": "0,25 l",
+     "price": 1.69,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Nápoj z minerálnej vody rôzne druhy",
+     "qty": "1,5 l",
+     "price": 0.95,
+     "old_price": 1.19,
+     "note": "s Kaufland Card 0.85"
+    },
+    {
+     "name": "Mletá káva rôzne druhy Jacobs Velvet",
+     "qty": "2 x 250 g",
+     "price": 6.99,
+     "old_price": 9.99,
+     "note": null
+    },
+    {
+     "name": "Víno rôzne druhy",
+     "qty": "0,75 l",
+     "price": 5.59,
+     "old_price": 7.99,
+     "note": null
+    },
+    {
+     "name": "Likér 17 % Baileys Salted Caramel",
      "qty": "0,7 l",
-     "price": 9.99,
-     "old_price": 14.49,
-     "note": "s Kaufland Card XTRA"
-    },
-    {
-     "name": "Svetlé pivo 12 %",
-     "qty": "0,5 l",
-     "price": 0.79,
-     "old_price": 1.15,
+     "price": 15.99,
+     "old_price": 19.99,
      "note": null
     },
     {
-     "name": "Nealkoholické pivo",
-     "qty": "0,5 l",
+     "name": "Liehovina rôzne druhy Heffron",
+     "qty": "0,7 l",
+     "price": 13.99,
+     "old_price": 17.99,
+     "note": null
+    },
+    {
+     "name": "Vyprážané pirohy",
+     "qty": "250 g",
+     "price": 1.79,
+     "old_price": 2.19,
+     "note": null
+    },
+    {
+     "name": "Kabanosky",
+     "qty": "90 g",
+     "price": 3.29,
+     "old_price": null,
+     "note": "s Kaufland Card 2.49"
+    },
+    {
+     "name": "Plnené cestoviny rôzne druhy Rana",
+     "qty": "250 g",
+     "price": 3.39,
+     "old_price": null,
+     "note": "s Kaufland Card 2.59"
+    },
+    {
+     "name": "Pirohy",
+     "qty": "2 kg",
+     "price": 6.49,
+     "old_price": 7.99,
+     "note": null
+    },
+    {
+     "name": "Bageta rôzne druhy Dr. Oetker Bistro",
+     "qty": "250 g",
+     "price": 2.39,
+     "old_price": null,
+     "note": "s Kaufland Card 1.79"
+    },
+    {
+     "name": "Pizza Piccolinis rôzne druhy Buitoni",
+     "qty": "270 g",
+     "price": 2.89,
+     "old_price": 3.47,
+     "note": null
+    },
+    {
+     "name": "Obaľovaný syr PRÉSIDENT",
+     "qty": "200 g",
+     "price": 2.89,
+     "old_price": 3.89,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Obaľovaný syr Galbani",
+     "qty": "150 g",
+     "price": 1.99,
+     "old_price": 2.69,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "BIO Gyoza VIČI",
+     "qty": "400 g",
+     "price": 4.49,
+     "old_price": 5.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Obaľované tvarôžky PAJERO",
+     "qty": "240 g",
+     "price": 3.19,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Mrazený polotovar P!CKERS",
+     "qty": "230 g",
+     "price": 2.99,
+     "old_price": 3.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Mrazený polotovar P!CKERS Onion Rings",
+     "qty": "350 g",
+     "price": 3.29,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Hotové jedlo THAI CUBE",
+     "qty": "320 - 350 g",
+     "price": 2.69,
+     "old_price": 3.49,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Hranolčeky zo sladkých zemiakov McCain",
+     "qty": "500 g",
+     "price": 3.09,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Zemiakové hranolčeky McCain FRI'STYLE",
+     "qty": "600 g",
+     "price": 2.29,
+     "old_price": 2.97,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Jogurt OLMA Olmíci",
+     "qty": "113 g",
+     "price": 0.39,
+     "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Kyslá smotana 16 % K-Classic",
+     "qty": "200 g",
+     "price": 0.44,
+     "old_price": 0.52,
+     "note": null
+    },
+    {
+     "name": "Zakysané mlieko rajo Acidko",
+     "qty": "450 g",
+     "price": 0.69,
+     "old_price": 1.09,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Smotanový krém Lipánek",
+     "qty": "130 g",
      "price": 0.69,
      "old_price": 1.09,
      "note": null
     },
     {
-     "name": "Fernet rôzne druhy 27 - 38 % alk.",
-     "qty": "1 l",
-     "price": 12.99,
-     "old_price": 18.99,
+     "name": "Smotanový jogurt delaktózovaný rajo Laktos-Free",
+     "qty": "145 g",
+     "price": 0.45,
+     "old_price": 0.65,
      "note": null
     },
     {
-     "name": "Whiskey alebo Medový likér 35 - 40 % alk.",
-     "qty": "1 l",
-     "price": 19.99,
-     "old_price": 29.99,
+     "name": "Jogurtový nápoj ACTIVIA",
+     "qty": "280 g",
+     "price": 0.89,
+     "old_price": 1.45,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Smotanový jogurt Zvolenský",
+     "qty": "145 g",
+     "price": 0.35,
+     "old_price": 0.59,
      "note": null
     },
     {
-     "name": "Borovička 38 % alk.",
-     "qty": "0,7 l",
-     "price": 7.99,
-     "old_price": 11.99,
-     "note": null
-    },
-    {
-     "name": "Whiskey 45 % alk.",
-     "qty": "0,7 l",
-     "price": 37.99,
-     "old_price": 49.99,
-     "note": null
-    },
-    {
-     "name": "Likér 40 % alk.",
-     "qty": "0,7 l",
-     "price": 29.99,
-     "old_price": 39.99,
-     "note": null
-    },
-    {
-     "name": "Gin 41 % alk.",
-     "qty": "0,7 l",
-     "price": 24.99,
-     "old_price": 32.99,
-     "note": null
-    },
-    {
-     "name": "Liehovina na báze rumu 40 % alk.",
-     "qty": "0,7 l",
-     "price": 29.99,
-     "old_price": 39.99,
-     "note": null
-    },
-    {
-     "name": "Destilát 52 % alk.",
-     "qty": "0,7 l",
-     "price": 29.99,
-     "old_price": 39.99,
-     "note": null
-    },
-    {
-     "name": "Destilát 40 % alk.",
-     "qty": "0,7 l",
-     "price": 25.99,
-     "old_price": 34.99,
-     "note": null
-    },
-    {
-     "name": "Rum 40 % alk.",
-     "qty": "0,7 l",
-     "price": 37.99,
-     "old_price": 49.99,
-     "note": null
-    },
-    {
-     "name": "Rum 40 % alk.",
-     "qty": "0,7 l",
-     "price": 31.99,
-     "old_price": 45.99,
-     "note": null
-    },
-    {
-     "name": "Škótska whisky 40 % alk.",
-     "qty": "0,7 l",
-     "price": 27.99,
-     "old_price": 37.91,
-     "note": null
-    },
-    {
-     "name": "Brandy 40 % alk.",
-     "qty": "0,7 l",
-     "price": 25.99,
-     "old_price": 35.99,
-     "note": null
-    },
-    {
-     "name": "Rum rôzne druhy 40 - 41 % alk.",
-     "qty": "0,7 l",
-     "price": 31.99,
-     "old_price": 45.99,
-     "note": null
-    },
-    {
-     "name": "Škótska whisky 40 % alk.",
-     "qty": "0,7 l",
-     "price": 33.99,
-     "old_price": 45.99,
-     "note": null
-    },
-    {
-     "name": "Rum 40 % alk.",
-     "qty": "0,7 l",
-     "price": 27.99,
-     "old_price": 39.99,
-     "note": null
-    },
-    {
-     "name": "Koňak 40 % alk.",
-     "qty": "0,7 l",
-     "price": 25.99,
-     "old_price": 32.99,
-     "note": null
-    },
-    {
-     "name": "BIO Vodka 40 % alk.",
-     "qty": "0,7 l",
-     "price": 37.99,
-     "old_price": 49.99,
-     "note": null
-    },
-    {
-     "name": "Liehovina 40 % alk.",
-     "qty": "0,7 l",
-     "price": 34.99,
-     "old_price": 45.99,
-     "note": null
-    },
-    {
-     "name": "Liehovina 40 % alk.",
-     "qty": "0,7 l",
-     "price": 25.99,
-     "old_price": 34.99,
-     "note": null
-    },
-    {
-     "name": "Detský príkrm rôzne druhy",
-     "qty": "250 g",
-     "price": 1.29,
-     "old_price": 1.65,
-     "note": null
-    },
-    {
-     "name": "Dojčenská mliečna výživa rôzne druhy",
-     "qty": "800 g",
-     "price": 13.99,
-     "old_price": 16.99,
-     "note": null
-    },
-    {
-     "name": "Hrozno červené",
+     "name": "Smotanový jogurt gréckeho typu Zvolenský GRÉCKY BIFI",
      "qty": "1 kg",
-     "price": 3.59,
-     "old_price": 4.99,
+     "price": 2.89,
+     "old_price": 4.19,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Biely jogurt HOLLANDIA ORIGINAL",
+     "qty": "500 g",
+     "price": 0.69,
+     "old_price": 0.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Jogurt Zott Jogobella",
+     "qty": "150 g",
+     "price": 0.39,
+     "old_price": 0.62,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Smotana na varenie 12 % K-Classic",
+     "qty": "200 g",
+     "price": 0.59,
+     "old_price": 0.79,
      "note": null
     },
     {
-     "name": "Avokádo zrelé",
-     "qty": "1 kus",
-     "price": 1.39,
+     "name": "Plnená roláda K-Classic",
+     "qty": "400 g",
+     "price": 1.99,
+     "old_price": 2.55,
+     "note": null
+    },
+    {
+     "name": "Klobása CSABAI",
+     "qty": "75 g",
+     "price": 1.49,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Leerdammer 45 % LEERDAMMER Original",
+     "qty": "170 g",
+     "price": 2.39,
+     "old_price": 3.69,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Kačacia pečeň v kačacej masti",
+     "qty": "180 g",
+     "price": 2.99,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Sledové filety SEKO",
+     "qty": "200 g",
+     "price": 1.59,
      "old_price": 2.19,
      "note": null
     },
     {
-     "name": "Jablko Smeralda",
-     "qty": "1 kg",
-     "price": 1.29,
-     "old_price": 1.99,
+     "name": "Cottage Cheese rajo",
+     "qty": "180 g",
+     "price": 0.89,
+     "old_price": 1.49,
      "note": null
     },
     {
-     "name": "Grep červený",
-     "qty": "1 kg",
-     "price": 1.59,
-     "old_price": 2.29,
-     "note": null
-    },
-    {
-     "name": "Paradajky koktailové strapcové",
-     "qty": "500 g balenie",
-     "price": 1.99,
-     "old_price": 3.29,
-     "note": null
-    },
-    {
-     "name": "Tekvica Hokaido",
-     "qty": "1 kg",
+     "name": "Treska Exklusiv RADOMA",
+     "qty": "140 g",
      "price": 0.99,
-     "old_price": 1.59,
+     "old_price": 1.49,
      "note": null
     },
     {
-     "name": "Brokolica",
-     "qty": "500 g balenie",
-     "price": 1.09,
+     "name": "Trvanlivé mlieko 3,5 % KAMI MILK",
+     "qty": "1 l",
+     "price": 0.75,
+     "old_price": 1.09,
+     "note": null
+    },
+    {
+     "name": "Krevety K-Classic",
+     "qty": "225 - 250 g",
+     "price": 3.29,
+     "old_price": 3.99,
+     "note": null
+    },
+    {
+     "name": "Zemiakové hranolčeky K-Classic FRENCH FRIES",
+     "qty": "2,5 kg",
+     "price": 2.79,
+     "old_price": 3.79,
+     "note": null
+    },
+    {
+     "name": "Žervé MADETA JIHOČESKÉ",
+     "qty": "150 g",
+     "price": 1.44,
      "old_price": 1.79,
      "note": null
     },
     {
-     "name": "Zeler stopkatý",
-     "qty": "1 kus",
-     "price": 0.99,
-     "old_price": 1.69,
+     "name": "Čerstvý syr delaktózovaný K-free",
+     "qty": "175 g",
+     "price": 1.05,
+     "old_price": 1.29,
      "note": null
     },
     {
-     "name": "Šalát rímsky mini",
-     "qty": "2 kusy v balení",
-     "price": 0.99,
-     "old_price": 1.69,
+     "name": "Mäkký čerstvý ochutený syr PRÉSIDENT Rondelé",
+     "qty": "100 g",
+     "price": 1.79,
+     "old_price": 2.29,
      "note": null
     },
     {
-     "name": "Pekárova žemľa",
-     "qty": "65 g",
-     "price": 0.14,
+     "name": "Krémový syr K-Classic",
+     "qty": "200 g",
+     "price": 0.99,
      "old_price": null,
      "note": null
     },
     {
-     "name": "Makovka maslová",
-     "qty": "70 g",
-     "price": 0.28,
-     "old_price": 0.35,
-     "note": null
-    },
-    {
-     "name": "Syrovo-cesnaková nátierka",
-     "qty": "100 g",
-     "price": 0.49,
-     "old_price": 0.69,
-     "note": "pultový predaj"
-    },
-    {
-     "name": "Zipser Jelenia klobása",
-     "qty": "100 g",
-     "price": 1.19,
-     "old_price": 1.59,
-     "note": "pultový predaj"
-    },
-    {
-     "name": "Kráľovská hydinová debrecínka",
-     "qty": "100 g",
-     "price": 0.79,
-     "old_price": 1.19,
-     "note": "pultový predaj"
-    },
-    {
-     "name": "Ramzes údený syr 45 %",
-     "qty": "100 g",
-     "price": 0.79,
-     "old_price": 1.09,
-     "note": "s Kaufland Card"
-    },
-    {
-     "name": "Kurča a 2 štvrtky stehenné",
-     "qty": "1 kg",
-     "price": 2.19,
-     "old_price": 3.19,
-     "note": null
-    },
-    {
-     "name": "Bravčové stehno",
-     "qty": "1 kg",
-     "price": 4.79,
-     "old_price": 5.99,
-     "note": "bez kosti, plátky 3 kusy alebo 5 kusov"
-    },
-    {
-     "name": "Kuracie nugety",
-     "qty": "360 g",
-     "price": 1.39,
-     "old_price": 1.99,
-     "note": "mrazené"
-    },
-    {
-     "name": "Cheesecake",
-     "qty": "1100 g",
-     "price": 8.99,
-     "old_price": 13.39,
-     "note": "rôzne druhy, mrazené"
-    },
-    {
-     "name": "Obaľovaný syr",
-     "qty": "200 g",
-     "price": 2.09,
-     "old_price": 2.79,
-     "note": "mrazené"
-    },
-    {
-     "name": "Tavený syr Bambino",
-     "qty": "100 g",
-     "price": 1.19,
+     "name": "Rastlinná nátierka LUNTER PATÉ DE TOFU",
+     "qty": "150 g",
+     "price": 1.35,
      "old_price": 1.69,
      "note": null
     },
     {
-     "name": "Plesnivec 45 %",
-     "qty": "80 g",
+     "name": "Smotana na šľahanie 33 % K-Classic",
+     "qty": "250 ml",
+     "price": 0.99,
+     "old_price": 1.29,
+     "note": null
+    },
+    {
+     "name": "Sójová alternatíva smotany na šľahanie alpro",
+     "qty": "250 ml",
+     "price": 1.79,
+     "old_price": 2.59,
+     "note": null
+    },
+    {
+     "name": "Jogurt HOLLANDIA GAZDOVSKÝ",
+     "qty": "200 g",
+     "price": 0.55,
+     "old_price": 0.75,
+     "note": null
+    },
+    {
+     "name": "Fermentovaný sójový výrobok alpro",
+     "qty": "150 g",
      "price": 1.09,
-     "old_price": 1.75,
+     "old_price": 1.45,
      "note": null
     },
     {
-     "name": "Oštiepok 40 % údený",
-     "qty": "370 g",
-     "price": 3.09,
-     "old_price": 3.88,
+     "name": "Med",
+     "qty": "500 g",
+     "price": 2.99,
+     "old_price": 3.89,
      "note": null
     },
     {
-     "name": "Makrela filety",
-     "qty": "170 g",
-     "price": 1.09,
-     "old_price": 1.49,
-     "note": "v oleji / v paradajkovej omáčke"
-    },
-    {
-     "name": "Slanina",
-     "qty": "100 g",
-     "price": 0.85,
-     "old_price": 0.99,
+     "name": "Čakankový sirup Emco",
+     "qty": "350 g",
+     "price": 3.59,
+     "old_price": 5.12,
      "note": null
     },
     {
-     "name": "Piškóty",
-     "qty": "240 g",
-     "price": 0.79,
-     "old_price": 0.95,
-     "note": null
-    },
-    {
-     "name": "Oblátky Manner",
-     "qty": "400 g",
+     "name": "Mascarpone Formagia",
+     "qty": "500 g",
      "price": 3.39,
      "old_price": 4.99,
      "note": "s Kaufland Card"
     },
     {
-     "name": "Snack",
-     "qty": "125 g",
-     "price": 0.79,
+     "name": "Soľ Solivary",
+     "qty": "1 kg",
+     "price": 0.42,
+     "old_price": 0.55,
+     "note": null
+    },
+    {
+     "name": "Himalájska soľ",
+     "qty": "1 kg",
+     "price": 1.99,
+     "old_price": 2.69,
+     "note": null
+    },
+    {
+     "name": "Krém na báze rastlinného tuku rajo Vegan",
+     "qty": "250 g",
+     "price": 1.79,
+     "old_price": 2.49,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Polievka CARPATHIA",
+     "qty": "44 - 73 g",
+     "price": 0.59,
+     "old_price": 0.69,
+     "note": null
+    },
+    {
+     "name": "Cukríky BON PARI",
+     "qty": "90 g",
+     "price": 0.89,
+     "old_price": 1.19,
+     "note": null
+    },
+    {
+     "name": "Zemiakové lupienky ORIGINÁLNE KROMĚŘÍŽSKÉ ZEMIAČIKY",
+     "qty": "70 g",
+     "price": 0.69,
      "old_price": 0.99,
-     "note": "rôzne druhy"
-    },
-    {
-     "name": "Čaj",
-     "qty": "25 - 35 g",
-     "price": 1.19,
-     "old_price": 1.69,
-     "note": "rôzne druhy"
-    },
-    {
-     "name": "Kešu Bio",
-     "qty": "150 g",
-     "price": 2.69,
-     "old_price": 3.99,
      "note": null
     },
     {
-     "name": "Čokoládová nátierka Chocremo",
-     "qty": "750 g",
-     "price": 2.89,
-     "old_price": 3.29,
+     "name": "Hotové jedlo Buldak",
+     "qty": "130 - 140 g",
+     "price": 1.79,
+     "old_price": 2.19,
      "note": null
     },
     {
-     "name": "Instantná káva Eduscho",
-     "qty": "180 - 200 g",
-     "price": 4.99,
-     "old_price": 8.99,
-     "note": "rôzne druhy"
-    },
-    {
-     "name": "Zeler s ananásom",
-     "qty": "340 g",
-     "price": 1.65,
-     "old_price": 2.49,
-     "note": "pevný podiel 200 g"
-    },
-    {
-     "name": "Zeleninové lečo",
-     "qty": "670 g",
-     "price": 1.69,
-     "old_price": 2.49,
+     "name": "Ovocné cukríky bombus FRUIT GUMMIES",
+     "qty": "35 g",
+     "price": 0.69,
+     "old_price": 0.99,
      "note": null
     },
     {
-     "name": "Ovocné víno",
-     "qty": "0,75 l",
-     "price": 2.69,
-     "old_price": 3.59,
-     "note": null
-    },
-    {
-     "name": "Mliečna nátierka",
-     "qty": "150 g",
+     "name": "Šošovicové chipsy SLOVAKIA",
+     "qty": "65 g",
      "price": 1.39,
      "old_price": 1.99,
      "note": null
     },
     {
-     "name": "Kyslomliečny výrobok Skyr",
-     "qty": "130 g",
-     "price": 0.49,
+     "name": "Šumivý nápoj Dr.Oetker Bystrinka",
+     "qty": "8 g",
+     "price": 0.17,
+     "old_price": 0.23,
+     "note": null
+    },
+    {
+     "name": "Minerálna voda VINCENTKA",
+     "qty": "0,71 l",
+     "price": 1.59,
+     "old_price": 2.29,
+     "note": null
+    },
+    {
+     "name": "Sýtený čajový nápoj KOMBUCHA",
+     "qty": "0,75 l",
+     "price": 2.59,
+     "old_price": 3.61,
+     "note": null
+    },
+    {
+     "name": "Minerálna voda misst",
+     "qty": "1,21 l",
+     "price": 0.65,
+     "old_price": 0.89,
+     "note": null
+    },
+    {
+     "name": "Biely jogurt rajo PROBIO",
+     "qty": "135 g",
+     "price": 0.29,
+     "old_price": 0.39,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Tvarohový dezert KUNÍN Termix",
+     "qty": "90 g",
+     "price": 0.55,
      "old_price": 0.75,
-     "note": null
+     "note": "s Kaufland Card"
     },
     {
-     "name": "Pstruh lososovitý plátky",
+     "name": "Tavený syr BAMBINO",
+     "qty": "140 g",
+     "price": 1.79,
+     "old_price": 2.29,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Údená makrela K-Classic",
      "qty": "100 g",
-     "price": 3.09,
-     "old_price": 3.99,
+     "price": 1.19,
+     "old_price": 1.39,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Zlatá pečať šunka Baron",
+     "qty": "500 g",
+     "price": 4.49,
+     "old_price": 5.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Mozzarella Galbani PERLINE",
+     "qty": "285 g",
+     "price": 1.79,
+     "old_price": 2.29,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Rybie prsty K-Classic",
+     "qty": "405 g",
+     "price": 2.69,
+     "old_price": 3.89,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Spišské párky mecom",
+     "qty": "500 g",
+     "price": 5.29,
+     "old_price": 6.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Saláma Poličan K-Classic",
+     "qty": "100 g",
+     "price": 1.09,
+     "old_price": 1.49,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Funkčný čaj BERCOFF",
+     "qty": "27 - 35 g",
+     "price": 1.39,
+     "old_price": 1.89,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Oblátky v čokoláde Nestlé KitKat",
+     "qty": "40 - 42 g",
+     "price": 0.69,
+     "old_price": 0.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Perník",
+     "qty": "50 g",
+     "price": 0.49,
+     "old_price": 0.65,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Chia semienka K-Bio",
+     "qty": "300 g",
+     "price": 1.99,
+     "old_price": 2.59,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Makrela v rastlinnom oleji SOKRA",
+     "qty": "160 g",
+     "price": 1.99,
+     "old_price": 2.69,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Cereálie K-Classic Wonder Zimties / duo Bobbles",
+     "qty": "500 g",
+     "price": 1.39,
+     "old_price": 1.89,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Červená paprika rezaná K-Classic",
+     "qty": "320 g",
+     "price": 1.19,
+     "old_price": 1.68,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Dlhozrnná ryža K-Classic",
+     "qty": "1 kg",
+     "price": 1.19,
+     "old_price": 1.49,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Whisky Johnnie Walker RED LABEL",
+     "qty": "0,7 l",
+     "price": 13.49,
+     "old_price": 15.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Zmes na špagety Hamé",
+     "qty": "400 g",
+     "price": 1.39,
+     "old_price": 1.85,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Prepeličie cestoviny",
+     "qty": "250 g",
+     "price": 1.05,
+     "old_price": 1.38,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Víno La Fiesta",
+     "qty": "0,75 l",
+     "price": 2.19,
+     "old_price": 2.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Olej KLASIK",
+     "qty": "1 l",
+     "price": 3.29,
+     "old_price": 4.79,
      "note": null
     },
     {
-     "name": "Zrejúci syr 40 - 45 %",
-     "qty": "250 g",
-     "price": 2.29,
-     "old_price": 2.99,
-     "note": "mix plátkov"
+     "name": "Olivový olej Costa d'Oro",
+     "qty": "1 l",
+     "price": 5.59,
+     "old_price": 7.99,
+     "note": null
     },
     {
-     "name": "Zmes ovocia",
-     "qty": "750 g",
-     "price": 3.59,
+     "name": "Müsli graci",
+     "qty": "500 g",
+     "price": 3.49,
      "old_price": 4.99,
-     "note": "rôzne druhy, mrazené"
+     "note": null
     },
     {
-     "name": "Biskupský chlebíček",
+     "name": "Arašidová nátierka NUGETA",
+     "qty": "340 g",
+     "price": 2.99,
+     "old_price": 4.29,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Piškóty K-Classic LÖFFELBISKUIT",
      "qty": "400 g",
-     "price": 1.89,
-     "old_price": 2.49,
-     "note": "s Kaufland Card"
+     "price": 1.59,
+     "old_price": 1.99,
+     "note": null
     },
     {
-     "name": "Ščipák humenský",
-     "qty": "470 g",
-     "price": 3.69,
-     "old_price": 4.99,
-     "note": "s Kaufland Card"
-    },
-    {
-     "name": "Vysočina saláma",
-     "qty": "75 g",
-     "price": 0.59,
+     "name": "Kryštálový cukor",
+     "qty": "1 kg",
+     "price": 0.75,
      "old_price": null,
+     "note": null
+    },
+    {
+     "name": "Granola Nestlé Fitness",
+     "qty": "300 g",
+     "price": 2.99,
+     "old_price": 4.19,
+     "note": null
+    },
+    {
+     "name": "Sušienky BeBe Dobré ráno",
+     "qty": "360 g",
+     "price": 2.09,
+     "old_price": 3.79,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Guľatozrnná ryža K-Classic",
+     "qty": "1 kg",
+     "price": 1.09,
+     "old_price": 1.29,
+     "note": null
+    },
+    {
+     "name": "Sled' v oleji K-Classic",
+     "qty": "170 g",
+     "price": 1.09,
+     "old_price": 1.49,
+     "note": null
+    },
+    {
+     "name": "Ananás kúsky K-Classic",
+     "qty": "560 g",
+     "price": 1.39,
+     "old_price": 1.85,
+     "note": null
+    },
+    {
+     "name": "Želé cukríky HARIBO",
+     "qty": "80 - 100 g",
+     "price": 0.79,
+     "old_price": 1.19,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Čokoláda Studentská",
+     "qty": "225 - 250 g",
+     "price": 2.99,
+     "old_price": 4.99,
+     "note": null
+    },
+    {
+     "name": "Dezert merci",
+     "qty": "250 g",
+     "price": 4.39,
+     "old_price": 6.99,
+     "note": null
+    },
+    {
+     "name": "Čokoláda Figaro",
+     "qty": "80 g",
+     "price": 1.39,
+     "old_price": 1.99,
+     "note": null
+    },
+    {
+     "name": "Oblátky OPAVIA OPLATKY",
+     "qty": "146 g",
+     "price": 0.79,
+     "old_price": 1.69,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Dezert Lindt SWISS LUXURY SELECTION",
+     "qty": "230 g",
+     "price": 14.99,
+     "old_price": 19.99,
+     "note": null
+    },
+    {
+     "name": "Žuvačky DOUBLEMINT / SPEARMINT / Big Red",
+     "qty": "14 g",
+     "price": 0.55,
+     "old_price": 0.69,
+     "note": null
+    },
+    {
+     "name": "Čokoládová tyčinka 3Bit",
+     "qty": "46 g",
+     "price": 0.49,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Oblátky Madison",
+     "qty": "36 g",
+     "price": 0.24,
+     "old_price": 0.32,
+     "note": null
+    },
+    {
+     "name": "Cukríky STORCK Schoko Toffees",
+     "qty": "325 g",
+     "price": 2.69,
+     "old_price": 3.59,
+     "note": null
+    },
+    {
+     "name": "Instantná káva DAVIDOFF",
+     "qty": "90 - 100 g",
+     "price": 5.89,
+     "old_price": 11.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Mletá káva Segafredo INTERMEZZO",
+     "qty": "250 g",
+     "price": 3.49,
+     "old_price": 4.99,
+     "note": null
+    },
+    {
+     "name": "Zrnková káva L'OR",
+     "qty": "500 g",
+     "price": 10.99,
+     "old_price": 15.99,
+     "note": null
+    },
+    {
+     "name": "Nealkoholický radler Zlatý Bažant 0,0%",
+     "qty": "0,33 l",
+     "price": 0.69,
+     "old_price": 0.99,
+     "note": null
+    },
+    {
+     "name": "Ovocný nápoj K-Classic",
+     "qty": "1,5 l",
+     "price": 0.99,
+     "old_price": 1.39,
+     "note": null
+    },
+    {
+     "name": "K-GOLD EDITION Šťava 100 % K-Classic",
+     "qty": "1 l",
+     "price": 1.99,
+     "old_price": 2.79,
+     "note": null
+    },
+    {
+     "name": "Ochutená minerálna voda MAGNESIA",
+     "qty": "1,5 l",
+     "price": 1.09,
+     "old_price": 1.49,
+     "note": null
+    },
+    {
+     "name": "Sirup s vitamínmi Jupí",
+     "qty": "0,7 l",
+     "price": 1.99,
+     "old_price": 2.99,
+     "note": null
+    },
+    {
+     "name": "Minerálna voda Kláštorná Kalcia",
+     "qty": "1,5 l",
+     "price": 0.49,
+     "old_price": 0.79,
+     "note": null
+    },
+    {
+     "name": "Ľadový čaj fuze tea",
+     "qty": "1,5 l",
+     "price": 1.89,
+     "old_price": 2.59,
+     "note": null
+    },
+    {
+     "name": "Svetlý ležiak 12 % Budweiser Budvar",
+     "qty": "0,5 l",
+     "price": 0.65,
+     "old_price": 1.19,
+     "note": null
+    },
+    {
+     "name": "Svetlé pivo 11 % BERNARD",
+     "qty": "0,5 l",
+     "price": 0.89,
+     "old_price": 1.19,
+     "note": null
+    },
+    {
+     "name": "Svetlé pivo 10 % Kelt",
+     "qty": "0,5 l",
+     "price": 0.39,
+     "old_price": 0.59,
+     "note": null
+    },
+    {
+     "name": "Svetlé pivo 11 % Zlatý Bažant '73",
+     "qty": "8 x 0,5 l",
+     "price": 5.49,
+     "old_price": 8.19,
+     "note": null
+    },
+    {
+     "name": "Írska whiskey / Medový likér TULLAMORE D.E.W.",
+     "qty": "0,7 l",
+     "price": 13.99,
+     "old_price": 18.99,
+     "note": null
+    },
+    {
+     "name": "Liehovina KLASIK SLIVKA",
+     "qty": "0,7 l",
+     "price": 6.99,
+     "old_price": 9.39,
+     "note": null
+    },
+    {
+     "name": "Víno",
+     "qty": "0,75 l",
+     "price": 3.99,
+     "old_price": 5.59,
+     "note": null
+    },
+    {
+     "name": "Víno ZÁMOCKÉ",
+     "qty": "1 l",
+     "price": 2.49,
+     "old_price": 3.59,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Likér APEROL",
+     "qty": "0,7 l",
+     "price": 10.99,
+     "old_price": 13.99,
+     "note": null
+    },
+    {
+     "name": "Rum PLANTERA GRANDE RESERVA",
+     "qty": "0,7 l",
+     "price": 19.99,
+     "old_price": 29.99,
+     "note": null
+    },
+    {
+     "name": "Tequila OLMECA",
+     "qty": "0,7 l",
+     "price": 16.99,
+     "old_price": 23.99,
+     "note": null
+    },
+    {
+     "name": "Whisky NESTVILLE WHISKY",
+     "qty": "0,7 l",
+     "price": 13.99,
+     "old_price": 19.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Liehovina KRAKEN",
+     "qty": "0,7 l",
+     "price": 29.99,
+     "old_price": 39.99,
+     "note": null
+    },
+    {
+     "name": "Brandy SOBERANO",
+     "qty": "0,7 l",
+     "price": 11.99,
+     "old_price": 14.99,
+     "note": null
+    },
+    {
+     "name": "Vodka NICOLAUS",
+     "qty": "1 l",
+     "price": 10.99,
+     "old_price": 13.99,
+     "note": null
+    },
+    {
+     "name": "Destilát Gazdovská slivovica",
+     "qty": "1 l",
+     "price": 21.99,
+     "old_price": 28.99,
+     "note": null
+    },
+    {
+     "name": "Víno EL CARISMA Tempranillo / Airen",
+     "qty": "3 l",
+     "price": 4.79,
+     "old_price": 5.79,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Víno EL CARISMA",
+     "qty": "0,25 l",
+     "price": 1.25,
+     "old_price": 1.59,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Víno EL CARISMA",
+     "qty": "1 l",
+     "price": 1.89,
+     "old_price": 2.45,
+     "note": null
+    },
+    {
+     "name": "Víno EL CARISMA RIOJA",
+     "qty": "0,75 l",
+     "price": 2.59,
+     "old_price": 3.29,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Energetický nápoj CRAZY WOLF",
+     "qty": "0,5 l",
+     "price": 0.79,
+     "old_price": 0.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Energetický nápoj CRAZY WOLF",
+     "qty": "1 l",
+     "price": 1.29,
+     "old_price": 1.64,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Nealkoholický radler LEON STEINER 0,0%",
+     "qty": "0,5 l",
+     "price": 0.52,
+     "old_price": 0.58,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Nealkoholický radler LEON STEINER ALCOHOL-FREE RADLER",
+     "qty": "0,5 l",
+     "price": 0.55,
+     "old_price": 0.69,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Nealkoholické pivo LEON STEINER ALCOHOL-FREE",
+     "qty": "0,5 l",
+     "price": 0.35,
+     "old_price": 0.39,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Svetlé pivo 3 % LEON STEINER SPECIAL",
+     "qty": "0,5 l",
+     "price": 0.43,
+     "old_price": 0.52,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Svetlý ležiak 5 % LEON STEINER PREMIUM LAGER BEER",
+     "qty": "0,5 l",
+     "price": 0.49,
+     "old_price": 0.59,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Svetlé pivo 7,2 % LEON STEINER STRONG BEER",
+     "qty": "0,5 l",
+     "price": 0.58,
+     "old_price": 0.69,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Svetlé pivo 4 % LEON STEINER LAGER",
+     "qty": "1,5 l",
+     "price": 1.09,
+     "old_price": 1.39,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Svetlé pivo 7,2 % LEON STEINER STRONG BEER",
+     "qty": "1,5 l",
+     "price": 1.59,
+     "old_price": 1.99,
+     "note": "s Kaufland Card"
+    },
+    {
+     "name": "Šumivé víno alebo Šumivý nealkoholický nápoj Hubert DE LUXE",
+     "qty": "0,75 l",
+     "price": 4.39,
+     "old_price": 7.49,
+     "note": null
+    },
+    {
+     "name": "Šumivé víno alebo Šumivý nealkoholický nápoj Hubert CLUB",
+     "qty": "0,75 l",
+     "price": 3.89,
+     "old_price": 5.59,
      "note": null
     }
    ]
